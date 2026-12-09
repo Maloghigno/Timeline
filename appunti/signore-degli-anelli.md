@@ -38,7 +38,7 @@ Ordine per fascia e nascita. «aperta» = nessun anno di fine (vivo o partito ne
 | Elladan | Elfi | 130 | aperta |
 | Elrohir | Elfi | 130 | aperta |
 | Arwen | Elfi | 241 | aperta |
-| Gandalf il Grigio | Maiar e Istari | 1000 | aperta |
+| Gandalf | Maiar e Istari | 1000 | aperta |
 | Radagast il Bruno | Maiar e Istari | 1000 | aperta |
 | Saruman | Maiar e Istari | 1000 | 3019 |
 | Sauron | L'Oscuro e i suoi servi | -322 | 3019 |

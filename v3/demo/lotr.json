@@ -283,7 +283,7 @@
   },
   {
    "id": "gandalf",
-   "nome": "Gandalf il Grigio",
+   "nome": "Gandalf",
    "nascita": 1000,
    "morte": null,
    "categoria": "istari",
@@ -291,7 +291,7 @@
     "compagnia",
     "consiglio"
    ],
-   "descrizione": "Un Maia, uno degli Istari giunti nella Terra di Mezzo verso il 1000. Cade a Moria il 15 gennaio 3019 e torna come Gandalf il Bianco. Il 29 settembre 3021 salpa per l'Ovest."
+   "descrizione": "Un Maia, uno degli Istari giunti nella Terra di Mezzo verso il 1000. Dopo la lotta con il Balrog a Moria (15 gennaio 3019) torna come Gandalf il Bianco. Il 29 settembre 3021 salpa per l'Ovest."
   },
   {
    "id": "saruman",
