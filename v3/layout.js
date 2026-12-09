@@ -292,6 +292,14 @@
 
     // ---- chi non ha gruppo: nel primo spazio libero fuori dai blocchi, vicino al suo gruppo secondario se ce l'ha ----
     var sec = opz.vicini || {};   // nome -> nomi di chi gli sta vicino (gruppo secondario, fili): serve a collocare chi non ha gruppo
+    // chi non ha gruppo e' attratto anche dagli altri senza gruppo della stessa categoria, cosi' restano raggruppati
+    var perCat = {};
+    soli.forEach(function (p) { if (p.cat != null) (perCat[p.cat] = perCat[p.cat] || []).push(p.id); });
+    sec = Object.assign({}, sec);
+    soli.forEach(function (p) {
+      if (p.cat == null) return;
+      sec[p.id] = (sec[p.id] || []).concat(perCat[p.cat].filter(function (n) { return n !== p.id; }));
+    });
     var occ = fin.occ, Hr = fin.Hr;
     var perNome = {}; P.forEach(function (p) { perNome[p.id] = p; });
     var pendenti = soli.slice().sort(function (u, v) { return u.x0 - v.x0 || u.i - v.i; });

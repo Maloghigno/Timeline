@@ -6,62 +6,52 @@
   {
    "id": "hobbit",
    "nome": "Hobbit",
-   "colore": "#6a8f3d",
-   "livello": 50
+   "colore": "#6a8f3d"
   },
   {
    "id": "nani",
    "nome": "Nani",
-   "colore": "#8a5a2e",
-   "livello": 40
+   "colore": "#8a5a2e"
   },
   {
    "id": "elfi",
    "nome": "Elfi",
-   "colore": "#3f8f9a",
-   "livello": 10
+   "colore": "#3f8f9a"
   },
   {
    "id": "istari",
    "nome": "Maiar e Istari",
-   "colore": "#7e7ab0",
-   "livello": 10
+   "colore": "#7e7ab0"
   },
   {
    "id": "oscuro",
    "nome": "L'Oscuro e i suoi servi",
-   "colore": "#2a1a1a",
-   "livello": 20
+   "colore": "#2a1a1a"
   },
   {
    "id": "gondor",
    "nome": "Uomini di Gondor",
-   "colore": "#4a6fa5",
-   "livello": 30
+   "colore": "#4a6fa5"
   },
   {
    "id": "rohan",
    "nome": "Rohirrim",
-   "colore": "#b8862b",
-   "livello": 30
+   "colore": "#b8862b"
   },
   {
    "id": "nord",
    "nome": "Dúnedain del Nord",
-   "colore": "#5f6f52",
-   "livello": 30
+   "colore": "#5f6f52"
   },
   {
    "id": "numenor",
    "nome": "Númenóreani (Ultima Alleanza)",
-   "colore": "#8e6aa8",
-   "livello": 30
+   "colore": "#8e6aa8"
   },
   {
    "id": "dale",
    "nome": "Uomini di Dale",
-   "colore": "#5a8aa0",
-   "livello": 30
+   "colore": "#5a8aa0"
   }
  ],
  "gruppi": [
