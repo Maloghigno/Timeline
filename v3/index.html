@@ -203,6 +203,7 @@
       var rp = { id: nuovoId('p', p.id), nome: nome, nascita: n, morte: m, categoria: perId(out.categorie, p.categoria) ? p.categoria : null,
                             gruppi: gr.slice(0, 2), descrizione: testo(p.descrizione, 800) };
       if (Number.isInteger(p.livello) && Math.abs(p.livello) <= 999) rp.livello = p.livello;   // facoltativo: scavalca il livello della categoria
+      if (typeof p.vicino === 'string' && p.vicino) rp.vicino = p.vicino.slice(0, 60);   // facoltativo: id di un personaggio accanto a cui disegnarlo (senza filo)
       out.personaggi.push(rp);
     });
     arr('fili').forEach(function (f) {
@@ -356,6 +357,7 @@
     if (vuoto) { L = null; els = { p: [], g: {} }; aggiornaStat(); return; }
     var vicini = {};
     D.fili.forEach(function (f) { f.membri.forEach(function (id) { vicini[id] = (vicini[id] || []).concat(f.membri.filter(function (m) { return m !== id; })); }); });
+    D.personaggi.forEach(function (p) { if (p.vicino && idx[p.vicino] != null && p.vicino !== p.id) { vicini[p.id] = (vicini[p.id] || []).concat([p.vicino]); vicini[p.vicino] = (vicini[p.vicino] || []).concat([p.id]); } });
     var estremi = []; D.eventi.forEach(function (e) { estremi.push(e.da, e.a); });
     var persone = D.personaggi.map(function (p) { return { id: p.id, nome: p.nome, cat: p.categoria, nascita: p.nascita, morte: p.morte, gruppi: p.gruppi, livello: p.livello }; });
     var larghezza = Math.max(900, scroller.clientWidth - 2 * MARGINE - 60) * ui.zoom;

@@ -14,7 +14,7 @@ Dati per la demo [`v3/demo/lotr.json`](../v3/demo/lotr.json). Stesso metodo di [
 - **Anno non dato:** la barra parte dal primo anno documentato (stessa regola di Westeros) e la nota a piè di pagina della timeline lo spiega (non le schede dei personaggi). Casi: Smaug (2000, «presumibilmente nel terzo millennio della Terza Era»), Re stregone (1300, fondazione di Angmar), Dori, Nori, Ori, Bifur, Bofur, Bombur (2763, primo anno possibile dell'intervallo 2763–c. 2814). Gli orchi del 3019 hanno la sola morte nota: vedi sopra.
 - **Óin:** la fonte dice «forse nel 2994 o dopo»; l'anno 2994 è **dedotto** dal Libro di Mazarbul e dalla tomba di Balin a Moria. Per Balin e Ori il 2994 è nelle fonti. Dori, Nori, Bifur, Bofur e Bombur non compaiono nella spedizione di Moria: nessuna deduzione possibile, barra aperta.
 - **Layout per gruppi (9/12/2026):** niente fasce per livello (la Compagnia compariva spezzata in cinque fasce): ogni gruppo è un blocco, al massimo due gruppi per personaggio; chi non ha gruppo si dispone accanto agli altri senza gruppo della stessa categoria. Il gruppo della Compagnia è `compatto`: i nove membri stanno nello stesso blocco, anche Gandalf, Aragorn e Boromir. Il campo `livello` resta supportato nel codice ma la demo non lo usa.
-- **Tolti su richiesta (9/12/2026):** il gruppo L'Ultima Alleanza con Elendil e Anárion (restano Isildur, primo portatore dell'Anello, e Gil-galad), Thranduil, Gothmog; i fili «La stirpe dei Sovrintendenti», «Da Isildur ad Aragorn» e «La morte di Smaug».
+- **Tolti su richiesta (9/12/2026):** il gruppo L'Ultima Alleanza con Elendil e Anárion (restano Isildur, primo portatore dell'Anello, e Gil-galad), Thranduil, Gothmog; i fili «La stirpe dei Sovrintendenti» e «La morte di Smaug»; «Da Isildur ad Aragorn» è tornato come «La spada di Isildur». Bard ha il campo `vicino: smaug`: sta accanto a Smaug senza filo.
 - Nomi italiani: da controllare sulle edizioni (Samvise, Peregrino Tuc, Thorin Scudodiquercia, Dáin Piediferro, Meriadoc Brandibuck, Re stregone di Angmar, Bard l'Arciere).
 
 ## Fonti
@@ -105,7 +105,8 @@ La Compagnia dell'Anello (compatto) · La spedizione a Erebor · Il Bianco Consi
 
 1. **I portatori dell'Anello** («elenco»): Isildur → Gollum → Bilbo → Frodo → Sam.
 2. **La stirpe di Durin** («elenco»): Thrór → Thráin II → Thorin → Dáin.
-3. **I re della Marca (selezione)** («elenco»): Thengel → Théoden → Éomer.
+3. **La spada di Isildur** («elenco»): Isildur → Arador → Arathorn II → Aragorn. I frammenti di Narsil passano agli eredi di Isildur; tra Isildur e Arador mancano più di trenta generazioni, i nomi sono una selezione.
+4. **I re della Marca (selezione)** («elenco»): Thengel → Théoden → Éomer.
 
 ## Eventi
 

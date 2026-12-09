@@ -298,7 +298,7 @@
     });
 
     // ---- chi non ha gruppo: nel primo spazio libero fuori dai blocchi, vicino al suo gruppo secondario se ce l'ha ----
-    var sec = opz.vicini || {};   // nome -> nomi di chi gli sta vicino (gruppo secondario, fili): serve a collocare chi non ha gruppo
+    var sec = opz.vicini || {}, secOrig = sec;   // nome -> nomi di chi gli sta vicino (gruppo secondario, fili): serve a collocare chi non ha gruppo
     // chi non ha gruppo e' attratto anche dagli altri senza gruppo della stessa categoria, cosi' restano raggruppati
     var perCat = {};
     soli.forEach(function (p) { if (p.cat != null) (perCat[p.cat] = perCat[p.cat] || []).push(p.id); });
@@ -313,7 +313,11 @@
     var haVicini = function (p) { return (sec[p.id] || []).some(function (n) { return perNome[n] && perNome[n].y != null; }); };
     while (pendenti.length) {
       var pi = 0;
-      for (var z = 0; z < pendenti.length; z++) if (haVicini(pendenti[z])) { pi = z; break; }
+      // prima chi ha accanto, gia' posato, un vicino dichiarato (filo o campo vicino), poi i vicini per categoria
+      var forte = function (p) { return (secOrig[p.id] || []).some(function (n) { return perNome[n] && perNome[n].y != null; }); };
+      pi = -1;
+      for (var z = 0; z < pendenti.length; z++) if (forte(pendenti[z])) { pi = z; break; }
+      if (pi < 0) { pi = 0; for (z = 0; z < pendenti.length; z++) if (haVicini(pendenti[z])) { pi = z; break; } }
       var p = pendenti.splice(pi, 1)[0];
       var target = soli.length < P.length ? Hr : 0, ys = [];   // senza vicini gia' posati: subito sotto i blocchi, non in cima
       (sec[p.id] || []).forEach(function (n) { var q = perNome[n]; if (q && q.y != null) ys.push(q.y / ROW); });

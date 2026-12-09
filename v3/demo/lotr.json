@@ -647,7 +647,8 @@
    "morte": 2977,
    "categoria": "dale",
    "gruppi": [],
-   "descrizione": "Arciere di Pontelagolungo; nel 2941 uccide Smaug, a circa 30 anni (ipotesi: la nascita è stimata di conseguenza, nel 2911). Rifonda Dale. Muore nel 2977."
+   "descrizione": "Arciere di Pontelagolungo; nel 2941 uccide Smaug, a circa 30 anni (ipotesi: la nascita è stimata di conseguenza, nel 2911). Rifonda Dale. Muore nel 2977.",
+   "vicino": "smaug"
   },
   {
    "id": "elladan",
@@ -731,6 +732,18 @@
     "thrain",
     "thorin",
     "dain"
+   ],
+   "ordine": "elenco"
+  },
+  {
+   "id": "isildur",
+   "nome": "La spada di Isildur",
+   "colore": "#5f6f52",
+   "membri": [
+    "isildur",
+    "arador",
+    "arathorn",
+    "aragorn"
    ],
    "ordine": "elenco"
   },
