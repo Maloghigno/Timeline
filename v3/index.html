@@ -133,8 +133,8 @@
     <div id="corpo"></div>
   </aside>
 </div>
-<footer>Ogni barra va dalla nascita alla morte; senza anno di morte è ancora in vita (barra con la freccia). Il colore indica la categoria, le aree colorate i gruppi (massimo 2 per personaggio),
-  le bande verticali gli eventi, le linee tra le barre i fili. I dati stanno solo in questo browser: esportali in JSON per salvarli o spostarli.</footer>
+<footer>Ogni barra copre la vita di un personaggio, dalla nascita alla morte; se manca l'anno di morte, la barra termina con una freccia. Il colore indica la categoria, le aree colorate i gruppi (al massimo due per personaggio), le bande verticali gli eventi, le linee tra le barre i fili. Passando su un nome si illuminano gruppi e fili che lo riguardano. I dati restano in questo browser: esporta il JSON per conservarli o condividerli.
+  <span id="nota-demo"></span></footer>
 <div id="scheda"></div>
 
 <script src="layout.js"></script>
@@ -150,7 +150,7 @@
   var GRIGIO = '#777777';
 
   // ---- dati ----
-  function vuoti() { return { versione: 3, titolo: '', suffisso: '', categorie: [], gruppi: [], fili: [], eventi: [], personaggi: [] }; }
+  function vuoti() { return { versione: 3, titolo: '', suffisso: '', nota: '', categorie: [], gruppi: [], fili: [], eventi: [], personaggi: [] }; }
   var D = vuoti();
   var ui = { tab: 'personaggi', modifica: null, filtro: '', catNascoste: {}, filiOff: {}, eventi: true, gruppi: true, cerca: '', hoverP: null, hoverG: null, zoom: 1, salvato: true, sicuro: null };
   var L = null, els = { p: [], g: {} }, idx = {};
@@ -185,8 +185,8 @@
     var arr = function (k) { if (o[k] == null) return []; if (!Array.isArray(o[k])) throw new Error('«' + k + '» deve essere un elenco.'); return o[k]; };
     var testo = function (s, max) { return String(s == null ? '' : s).slice(0, max); };
     var out = vuoti(), visti = {};
-    out.titolo = testo(o.titolo, 80); out.suffisso = testo(o.suffisso, 14);
-    var nuovoId = function (pref, id) { id = testo(id, 40); if (!id || visti[id]) id = uid(pref); visti[id] = 1; return id; };
+    out.titolo = testo(o.titolo, 80); out.suffisso = testo(o.suffisso, 14); out.nota = testo(o.nota, 700);
+    var nuovoId = function (pref, id) { id = testo(id, 40); var v = visti[pref] = visti[pref] || {}; if (!id || v[id]) id = uid(pref); v[id] = 1; return id; };   // id unici per tipo: un gruppo e un personaggio possono avere lo stesso id
     arr('categorie').forEach(function (c) { var rc = { id: nuovoId('c', c && c.id), nome: testo(c && c.nome, 60) || 'Categoria', colore: colore(c && c.colore, PAL_CAT[0]) };
       if (c && Number.isInteger(c.livello) && Math.abs(c.livello) <= 99) rc.livello = c.livello;   // facoltativo: fascia verticale (piu' basso = piu' in alto)
       out.categorie.push(rc); });
@@ -676,6 +676,7 @@
     document.getElementById('titolo').value = D.titolo;
     larghezzaTitolo();
     document.getElementById('suffisso').value = D.suffisso;
+    var nd = document.getElementById('nota-demo'); nd.textContent = D.nota || ''; nd.style.display = D.nota ? 'block' : 'none'; nd.style.marginTop = '3px';
     document.title = (D.titolo || 'Timeline v3') + ' · Timeline v3';
     costruisciControlli(); pannello(); ridisegna();
   }

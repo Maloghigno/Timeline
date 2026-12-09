@@ -10,9 +10,9 @@ Dati per la demo [`v3/demo/lotr.json`](../v3/demo/lotr.json). Stesso metodo di [
 - **Immortali** (Elfi, Maiar): la barra parte dal limite sinistro (−322) se la nascita è anteriore o non datata. Eccezioni con anno documentato: Arwen (241), Elladan ed Elrohir (130), Gandalf, Saruman e Radagast (verso il 1000, arrivo degli Istari, Appendice B).
 - **Chi salpa nel 3021** (Frodo, Bilbo, Gandalf, Elrond, Galadriel): **non muore**, la barra è aperta (correzione del 9/12: prima finiva al 3021 e sembrava una morte).
 - **Chi vive oltre il 3021:** barra aperta; la scheda dice che la fine è nella Quarta Era (Q.E.).
-- **Anno non dato:** la barra parte dal primo anno documentato (stessa regola di Westeros) e la scheda lo dice. Casi: Azog (2790), Bolg (2799), Bard (2941), Re stregone (1300, fondazione di Angmar), Dori, Nori, Ori, Bifur, Bofur, Bombur (2763, primo anno possibile dell'intervallo 2763–c. 2814). Gli orchi del 3019 (Grishnákh, Uglúk, Shagrat, Gorbag, Gothmog) hanno la sola morte nota: barra puntiforme nel 3019.
+- **Anno non dato:** la barra parte dal primo anno documentato (stessa regola di Westeros) e la nota a piè di pagina della timeline lo spiega (non le schede dei personaggi). Casi: Smaug (2000, «presumibilmente nel terzo millennio della Terza Era»), Azog (2790), Bolg (2799), Bard (2941), Re stregone (1300, fondazione di Angmar), Dori, Nori, Ori, Bifur, Bofur, Bombur (2763, primo anno possibile dell'intervallo 2763–c. 2814). Gli orchi del 3019 (Grishnákh, Uglúk, Shagrat, Gorbag) hanno la sola morte nota: barra puntiforme nel 3019.
 - **Óin:** la fonte dice «forse nel 2994 o dopo»; l'anno 2994 è **dedotto** dal Libro di Mazarbul e dalla tomba di Balin a Moria. Per Balin e Ori il 2994 è nelle fonti. Dori, Nori, Bifur, Bofur e Bombur non compaiono nella spedizione di Moria: nessuna deduzione possibile, barra aperta.
-- **Fasce per livello:** campo facoltativo `livello` sulla categoria (più basso = più in alto): Elfi e Maiar 0, l'Oscuro 1, Nani 2, Uomini (Númenóreani, Gondor, Rohan, Dúnedain, Dale) 3, Hobbit 4.
+- **Fasce per livello:** campo facoltativo `livello` sulla categoria (più basso = più in alto): Elfi e Maiar 0, l'Oscuro 1, Uomini (Númenóreani, Gondor, Rohan, Dúnedain, Dale) 2, Nani 3, Hobbit 4. Gli Uomini stanno subito sotto l'Oscuro perché Bard e Smaug (filo «La morte di Smaug») siano in fasce vicine; i Nani stanno accanto agli Hobbit.
 - Nomi italiani: da controllare sulle edizioni (Samvise, Peregrino Tuc, Thorin Scudodiquercia, Dáin Piediferro, Meriadoc Brandibuck, Re stregone di Angmar, Bard l'Arciere).
 
 ## Fonti
@@ -22,7 +22,7 @@ Dati per la demo [`v3/demo/lotr.json`](../v3/demo/lotr.json). Stesso metodo di [
 - Il sito *Fandom* e le pagine fan non sono usati per le date.
 - Pagine lette il 9/12/2026. Ricerca strutturata con l'agente Firecrawl sulle infobox di Tolkien Gateway per i personaggi aggiunti (nani, orchi, predecessori, Ultima Alleanza).
 
-## Personaggi ✅ (64)
+## Personaggi ✅ (63)
 
 Ordine per fascia e nascita. «aperta» = nessun anno di fine (vivo o partito nel 3021 o morte non data).
 
@@ -43,31 +43,13 @@ Ordine per fascia e nascita. «aperta» = nessun anno di fine (vivo o partito ne
 | Saruman | Maiar e Istari | 1000 | 3019 |
 | Sauron | L'Oscuro e i suoi servi | -322 | 3019 |
 | Re stregone di Angmar | L'Oscuro e i suoi servi | 1300 | 3019 |
-| Smaug | L'Oscuro e i suoi servi | 2770 | 2941 |
+| Smaug | L'Oscuro e i suoi servi | 2000 | 2941 |
 | Azog | L'Oscuro e i suoi servi | 2790 | 2799 |
 | Bolg | L'Oscuro e i suoi servi | 2799 | 2941 |
 | Gorbag | L'Oscuro e i suoi servi | 3019 | 3019 |
-| Gothmog (Luogotenente di Morgul) | L'Oscuro e i suoi servi | 3019 | 3019 |
 | Grishnákh | L'Oscuro e i suoi servi | 3019 | 3019 |
 | Shagrat | L'Oscuro e i suoi servi | 3019 | 3019 |
 | Uglúk | L'Oscuro e i suoi servi | 3019 | 3019 |
-| Thrór | Nani | 2542 | 2790 |
-| Thráin II | Nani | 2644 | 2850 |
-| Thorin Scudodiquercia | Nani | 2746 | 2941 |
-| Balin | Nani | 2763 | 2994 |
-| Bifur | Nani | 2763 | aperta |
-| Bofur | Nani | 2763 | aperta |
-| Bombur | Nani | 2763 | aperta |
-| Dori | Nani | 2763 | aperta |
-| Nori | Nani | 2763 | aperta |
-| Ori | Nani | 2763 | 2994 |
-| Dáin Piediferro | Nani | 2767 | 3019 |
-| Dwalin | Nani | 2772 | aperta |
-| Óin | Nani | 2774 | 2994 |
-| Glóin | Nani | 2783 | aperta |
-| Fíli | Nani | 2859 | 2941 |
-| Kíli | Nani | 2864 | 2941 |
-| Gimli | Nani | 2879 | aperta |
 | Elendil | Númenóreani (Ultima Alleanza) | -322 | 0 |
 | Isildur | Númenóreani (Ultima Alleanza) | -232 | 2 |
 | Anárion | Númenóreani (Ultima Alleanza) | -222 | -1 |
@@ -86,6 +68,23 @@ Ordine per fascia e nascita. «aperta» = nessun anno di fine (vivo o partito ne
 | Faramir | Uomini di Gondor | 2983 | aperta |
 | Éomer | Rohirrim | 2991 | aperta |
 | Éowyn | Rohirrim | 2995 | aperta |
+| Thrór | Nani | 2542 | 2790 |
+| Thráin II | Nani | 2644 | 2850 |
+| Thorin Scudodiquercia | Nani | 2746 | 2941 |
+| Balin | Nani | 2763 | 2994 |
+| Bifur | Nani | 2763 | aperta |
+| Bofur | Nani | 2763 | aperta |
+| Bombur | Nani | 2763 | aperta |
+| Dori | Nani | 2763 | aperta |
+| Nori | Nani | 2763 | aperta |
+| Ori | Nani | 2763 | 2994 |
+| Dáin Piediferro | Nani | 2767 | 3019 |
+| Dwalin | Nani | 2772 | aperta |
+| Óin | Nani | 2774 | 2994 |
+| Glóin | Nani | 2783 | aperta |
+| Fíli | Nani | 2859 | 2941 |
+| Kíli | Nani | 2864 | 2941 |
+| Gimli | Nani | 2879 | aperta |
 | Gollum (Sméagol) | Hobbit | 2430 | 3019 |
 | Bilbo Baggins | Hobbit | 2890 | aperta |
 | Frodo Baggins | Hobbit | 2968 | aperta |
@@ -97,20 +96,22 @@ Ordine per fascia e nascita. «aperta» = nessun anno di fine (vivo o partito ne
 
 - **Beorn:** nascita «prima del 2941» e morte «prima del 3018», solo limiti.
 - **Golfimbul** (morto nel 2747), **Déagol** (2463), **Halbarad** (3019): solo l'anno di morte, nessun inizio sensato.
+- **Gothmog (Luogotenente di Morgul):** tolto su richiesta.
 - **Mouth of Sauron, Glorfindel, Gríma, Barbalbero:** nessun anno verificato in questa passata.
 - **Re di Gondor, Sovrintendenti, Dúnedain, re di Arnor e di Rohan oltre i predecessori diretti:** date raccolte (da Tolkien Gateway) ma non inserite, su richiesta.
 
 ## Gruppi
 
-La Compagnia dell'Anello · L'Ultima Alleanza · Thorin e Compagnia · Il Bianco Consiglio · Casa dei Sovrintendenti · Casa di Eorl (Rohan) · Dúnedain del Nord. Massimo 2 per personaggio.
+La Compagnia dell'Anello · L'Ultima Alleanza · La spedizione a Erebor · Il Bianco Consiglio · Casa dei Sovrintendenti · Casa di Eorl (Rohan) · Dúnedain del Nord. Massimo 2 per personaggio.
 
 ## Fili
 
 1. **I portatori dell'Anello** («elenco»): Gollum → Bilbo → Frodo → Sam.
 2. **La stirpe dei Sovrintendenti** («elenco»): Ecthelion II → Denethor II → Boromir → Faramir.
 3. **La stirpe di Durin** («elenco»): Thrór → Thráin II → Thorin → Dáin.
-4. **Gli eredi di Isildur (selezione)** («elenco»): Isildur → Arador → Arathorn II → Aragorn (saltano molte generazioni).
+4. **Da Isildur ad Aragorn (selezione)** («elenco»): Isildur → Arador → Arathorn II → Aragorn. Le date di Arador (2820–2930), Arathorn II e Aragorn tornano con le tabelle dei Dúnedain; tra Isildur e Arador mancano più di trenta generazioni, quindi il filo è dichiarato «selezione».
 5. **I re della Marca (selezione)** («elenco»): Thengel → Théoden → Éomer.
+6. **La morte di Smaug** («elenco»): Smaug → Bard.
 
 ## Eventi
 
@@ -123,7 +124,7 @@ La Compagnia dell'Anello · L'Ultima Alleanza · Thorin e Compagnia · Il Bianco
 | 2463 | Sméagol trova l'Anello |
 | 2770–2941 | Smaug a Erebor |
 | 2799 | Battaglia di Azanulbizar |
-| 2941 | Cinque Eserciti (*Lo Hobbit*) |
+| 2941 | Lo Hobbit |
 | 2951 | Sauron si rivela |
 | 3018 | Consiglio di Elrond |
 | 3018–3019 | Guerra dell'Anello |
@@ -133,6 +134,7 @@ La Compagnia dell'Anello · L'Ultima Alleanza · Thorin e Compagnia · Il Bianco
 
 - **Il Bianco Consiglio** nasce nel 2463, ma l'evento non c'è. L'appartenenza di Radagast e di Círdan non è verificata, quindi non sono nel gruppo.
 - **Bard:** la fonte dà solo la morte (2977); la barra parte dal 2941, anno in cui uccide Smaug.
+- **Smaug:** «presumibilmente nato nel terzo millennio della Terza Era» (Tolkien Gateway); la barra parte dal 2000, primo anno dell'intervallo.
 - **Elessar:** Aragorn è «Capo dei Dúnedain» dal 2933 e Re dal 3019; qui resta in una sola categoria (Dúnedain del Nord).
 - **Cronologia discussa:** la cattura di Gollum è nel 3017 in Appendice B, ma nel 3018 nei *Racconti incompiuti*. Qui non serve.
 - **Layout:** le fasce per livello separano i gruppi trasversali (la Compagnia compare in cinque fasce); la zona 2700–3020 è affollata.

@@ -13,7 +13,7 @@
    "id": "nani",
    "nome": "Nani",
    "colore": "#8a5a2e",
-   "livello": 2
+   "livello": 3
   },
   {
    "id": "elfi",
@@ -37,31 +37,31 @@
    "id": "gondor",
    "nome": "Uomini di Gondor",
    "colore": "#4a6fa5",
-   "livello": 3
+   "livello": 2
   },
   {
    "id": "rohan",
    "nome": "Rohirrim",
    "colore": "#b8862b",
-   "livello": 3
+   "livello": 2
   },
   {
    "id": "nord",
    "nome": "Dúnedain del Nord",
    "colore": "#5f6f52",
-   "livello": 3
+   "livello": 2
   },
   {
    "id": "numenor",
    "nome": "Númenóreani (Ultima Alleanza)",
    "colore": "#8e6aa8",
-   "livello": 3
+   "livello": 2
   },
   {
    "id": "dale",
    "nome": "Uomini di Dale",
    "colore": "#5a8aa0",
-   "livello": 3
+   "livello": 2
   }
  ],
  "gruppi": [
@@ -72,7 +72,7 @@
   },
   {
    "id": "thorin",
-   "nome": "Thorin e Compagnia",
+   "nome": "La spedizione a Erebor",
    "colore": "#a8683a"
   },
   {
@@ -111,7 +111,7 @@
    "gruppi": [
     "thorin"
    ],
-   "descrizione": "Nato nel 2890. Parte per l'Ovest nel 3021: la barra resta aperta, la Terza Era non riporta nessuna sua morte."
+   "descrizione": "Nato nel 2890. Il 29 settembre 3021 lascia la Terra di Mezzo con Elrond e Galadriel."
   },
   {
    "id": "frodo",
@@ -122,7 +122,7 @@
    "gruppi": [
     "compagnia"
    ],
-   "descrizione": "Nato il 22 settembre 2968. Portatore dell'Anello nel 3018–3019. Il 29 settembre 3021 salpa dai Porti Grigi: non muore nella Terza Era, la barra resta aperta."
+   "descrizione": "Nato il 22 settembre 2968. Portatore dell'Anello nel 3018–3019. Il 29 settembre 3021 salpa dai Porti Grigi verso l'Ovest."
   },
   {
    "id": "sam",
@@ -133,7 +133,7 @@
    "gruppi": [
     "compagnia"
    ],
-   "descrizione": "Nato nel 2980. Compagno di Frodo fino al Monte Fato. La barra resta aperta: muore (o salpa) nella Quarta Era, oltre la timeline."
+   "descrizione": "Nato nel 2980. Compagno di Frodo fino al Monte Fato. Muore o lascia la Terra di Mezzo nella Quarta Era."
   },
   {
    "id": "merry",
@@ -144,7 +144,7 @@
    "gruppi": [
     "compagnia"
    ],
-   "descrizione": "Nato all'inizio del 2982. Combatte ai Campi del Pelennor con Éowyn. Muore nella Quarta Era (tra il 63 e il 120), oltre la timeline."
+   "descrizione": "Nato all'inizio del 2982. Combatte ai Campi del Pelennor con Éowyn. Muore nella Quarta Era, tra gli anni 63 e 120."
   },
   {
    "id": "pippin",
@@ -155,7 +155,7 @@
    "gruppi": [
     "compagnia"
    ],
-   "descrizione": "Nato nella primavera del 2990, il più giovane della Compagnia. Muore nella Quarta Era (tra il 63 e il 120), oltre la timeline."
+   "descrizione": "Nato nella primavera del 2990, il più giovane della Compagnia. Muore nella Quarta Era, tra gli anni 63 e 120."
   },
   {
    "id": "gollum",
@@ -164,7 +164,7 @@
    "morte": 3019,
    "categoria": "hobbit",
    "gruppi": [],
-   "descrizione": "Nato verso il 2430 (la fonte dà «c.»). Uccide Déagol per l'Anello nel 2463. Muore il 25 marzo 3019 nelle Fenditure del Fato, con l'Anello."
+   "descrizione": "Nato verso il 2430. Uccide Déagol per l'Anello nel 2463. Muore il 25 marzo 3019 nelle Fenditure del Fato, con l'Anello."
   },
   {
    "id": "thorin",
@@ -197,7 +197,7 @@
    "gruppi": [
     "thorin"
    ],
-   "descrizione": "Nato nel 2783, padre di Gimli. Con Thorin nel 2941; muore nel 15 della Quarta Era a Erebor, oltre la timeline."
+   "descrizione": "Nato nel 2783, padre di Gimli. Con Thorin nel 2941; muore a Erebor nell'anno 15 della Quarta Era."
   },
   {
    "id": "dain",
@@ -217,7 +217,7 @@
    "gruppi": [
     "compagnia"
    ],
-   "descrizione": "Nato nel 2879, figlio di Glóin. Nella Compagnia. La barra resta aperta: la fonte consultata non dà l'anno della morte (Quarta Era, oltre la timeline)."
+   "descrizione": "Nato nel 2879, figlio di Glóin. Nella Compagnia dell'Anello. Vive ancora nella Quarta Era; l'anno della sua morte non è noto."
   },
   {
    "id": "elrond",
@@ -228,7 +228,7 @@
    "gruppi": [
     "consiglio"
    ],
-   "descrizione": "Nato nella Prima Era (532): la barra parte dal limite sinistro. Signore di Granburrone. Il 29 settembre 3021 salpa per l'Ovest: barra aperta."
+   "descrizione": "Nato nella Prima Era (anno 532). Signore di Granburrone. Il 29 settembre 3021 salpa per l'Ovest."
   },
   {
    "id": "galadriel",
@@ -239,7 +239,7 @@
    "gruppi": [
     "consiglio"
    ],
-   "descrizione": "Nata negli Anni degli Alberi (1362): la barra parte dal limite sinistro. Il 29 settembre 3021 salpa per l'Ovest: barra aperta."
+   "descrizione": "Nata negli Anni degli Alberi (anno 1362). Signora di Lórien con Celeborn. Il 29 settembre 3021 salpa per l'Ovest."
   },
   {
    "id": "celeborn",
@@ -250,7 +250,7 @@
    "gruppi": [
     "consiglio"
    ],
-   "descrizione": "Nato prima della Terza Era: la barra parte dal limite sinistro. La fonte non dà un anno. Resta nella Terra di Mezzo oltre il 3021."
+   "descrizione": "Elfo Sinda, nato molto prima della Terza Era. Signore di Lórien con Galadriel; resta nella Terra di Mezzo dopo il 3021."
   },
   {
    "id": "thranduil",
@@ -259,7 +259,7 @@
    "morte": null,
    "categoria": "elfi",
    "gruppi": [],
-   "descrizione": "Nato prima della Terza Era («prima del 507 della Prima Era o a inizio Seconda»): la barra parte dal limite sinistro. Re degli Elfi del Reame Boscoso."
+   "descrizione": "Nato prima dell'anno 507 della Prima Era, o agli inizi della Seconda. Re degli Elfi del Reame Boscoso."
   },
   {
    "id": "legolas",
@@ -270,7 +270,7 @@
    "gruppi": [
     "compagnia"
    ],
-   "descrizione": "Figlio di Thranduil. La fonte non dà la nascita: la barra parte dal limite sinistro. Salpa per l'Ovest nella Quarta Era (Q.E. 120)."
+   "descrizione": "Figlio di Thranduil, nato in un'epoca imprecisata. Nella Compagnia dell'Anello. Salpa per l'Ovest nella Quarta Era, nell'anno 120."
   },
   {
    "id": "arwen",
@@ -279,7 +279,7 @@
    "morte": null,
    "categoria": "elfi",
    "gruppi": [],
-   "descrizione": "Nata nel 241. Figlia di Elrond, sposa Aragorn. Muore nella Quarta Era (Q.E. 121): barra aperta."
+   "descrizione": "Nata nel 241. Figlia di Elrond, sposa Aragorn. Muore nella Quarta Era, nell'anno 121."
   },
   {
    "id": "gandalf",
@@ -291,7 +291,7 @@
     "compagnia",
     "consiglio"
    ],
-   "descrizione": "Un Maia: gli Istari compaiono verso il 1000 (primo anno documentato, la barra parte da lì). Cade a Moria il 15 gennaio 3019 e torna come Gandalf il Bianco. Il 29 settembre 3021 salpa per l'Ovest: barra aperta."
+   "descrizione": "Un Maia, uno degli Istari giunti nella Terra di Mezzo verso il 1000. Cade a Moria il 15 gennaio 3019 e torna come Gandalf il Bianco. Il 29 settembre 3021 salpa per l'Ovest."
   },
   {
    "id": "saruman",
@@ -302,7 +302,7 @@
    "gruppi": [
     "consiglio"
    ],
-   "descrizione": "Un Maia, uno degli Istari comparsi verso il 1000 (primo anno documentato). Signore di Isengard (Orthanc dal 2759). Muore il 3 novembre 3019 a Borgo Sacco."
+   "descrizione": "Un Maia, uno degli Istari giunti nella Terra di Mezzo verso il 1000. Signore di Isengard (Orthanc dal 2759). Muore il 3 novembre 3019 a Borgo Sacco."
   },
   {
    "id": "sauron",
@@ -311,16 +311,16 @@
    "morte": 3019,
    "categoria": "oscuro",
    "gruppi": [],
-   "descrizione": "Un Maia: la barra parte dal limite sinistro. Forgia l'Unico Anello verso la S.E. 1600 (fuori scala). Distrutto il 25 marzo 3019 con la caduta dell'Anello."
+   "descrizione": "Un Maia. Forgia l'Unico Anello verso la S.E. 1600. Il 25 marzo 3019, con la distruzione dell'Anello, il suo potere si dissolve."
   },
   {
    "id": "smaug",
    "nome": "Smaug",
-   "nascita": 2770,
+   "nascita": 2000,
    "morte": 2941,
    "categoria": "oscuro",
    "gruppi": [],
-   "descrizione": "Anno di nascita non indicato dalla fonte (presumibilmente nel terzo millennio della Terza Era): la barra parte dal 2770, quando attacca Erebor e distrugge Dale. Ucciso da Bard nel 2941."
+   "descrizione": "Drago del Nord, nato presumibilmente nel terzo millennio della Terza Era. Nel 2770 attacca Erebor e distrugge Dale. Ucciso da Bard nel 2941."
   },
   {
    "id": "ecthelion",
@@ -365,7 +365,7 @@
    "gruppi": [
     "gondorg"
    ],
-   "descrizione": "Nato nel 2983, fratello minore di Boromir. Sopravvive alla guerra; la barra resta aperta."
+   "descrizione": "Nato nel 2983, fratello minore di Boromir. Sopravvive alla guerra."
   },
   {
    "id": "theoden",
@@ -398,7 +398,7 @@
    "gruppi": [
     "rohang"
    ],
-   "descrizione": "Nato nel 2991, nipote di Théoden e poi re di Rohan. La barra resta aperta."
+   "descrizione": "Nato nel 2991, nipote di Théoden. Gli succede come re di Rohan nel 3019."
   },
   {
    "id": "eowyn",
@@ -409,7 +409,7 @@
    "gruppi": [
     "rohang"
    ],
-   "descrizione": "Nata nel 2995, sorella di Éomer. Uccide il Re Stregone ai Campi del Pelennor. La barra resta aperta."
+   "descrizione": "Nata nel 2995, sorella di Éomer. Uccide il Re stregone ai Campi del Pelennor."
   },
   {
    "id": "arathorn",
@@ -443,7 +443,7 @@
     "compagnia",
     "duned"
    ],
-   "descrizione": "Nato il 1° marzo 2931. Ramingo, poi re di Gondor e Arnor dal 3019. La barra resta aperta: muore nella Quarta Era, oltre la timeline."
+   "descrizione": "Nato il 1° marzo 2931. Capo dei Dúnedain dal 2933, re di Gondor e Arnor dal 3019. Muore nella Quarta Era, nell'anno 120."
   },
   {
    "id": "elendil",
@@ -487,7 +487,7 @@
    "gruppi": [
     "ultima"
    ],
-   "descrizione": "Nato nella Prima Era (circa P.E. 455): la barra parte dal limite sinistro. Ultimo Alto Re dei Noldor, muore nella S.E. 3441 (anno 0)."
+   "descrizione": "Ultimo Alto Re dei Noldor, nato nella Prima Era. Muore nella S.E. 3441 (anno 0) all'assedio di Barad-dûr."
   },
   {
    "id": "cirdan",
@@ -496,7 +496,7 @@
    "morte": null,
    "categoria": "elfi",
    "gruppi": [],
-   "descrizione": "Nato negli Anni degli Alberi: la barra parte dal limite sinistro. Il Costruttore di Navi dei Porti Grigi; salpa dopo la Quarta Era."
+   "descrizione": "Il Costruttore di Navi dei Porti Grigi, nato negli Anni degli Alberi. Salpa per l'Ovest dopo la Quarta Era."
   },
   {
    "id": "thror",
@@ -547,7 +547,7 @@
    "gruppi": [
     "thorin"
    ],
-   "descrizione": "Nato nel 2772. Muore nella Quarta Era (Q.E. 91): barra aperta."
+   "descrizione": "Nato nel 2772. Della compagnia di Thorin. Muore nella Quarta Era, nell'anno 91."
   },
   {
    "id": "dori",
@@ -558,7 +558,7 @@
    "gruppi": [
     "thorin"
    ],
-   "descrizione": "Nato tra il 2763 e circa il 2814: la barra parte dal primo anno possibile. La morte non è data: barra aperta."
+   "descrizione": "Nato tra il 2763 e il 2814 circa. Della compagnia di Thorin. L'anno della morte non è noto."
   },
   {
    "id": "nori",
@@ -569,7 +569,7 @@
    "gruppi": [
     "thorin"
    ],
-   "descrizione": "Nato tra il 2763 e circa il 2814: la barra parte dal primo anno possibile. La morte non è data: barra aperta."
+   "descrizione": "Nato tra il 2763 e il 2814 circa. Della compagnia di Thorin. L'anno della morte non è noto."
   },
   {
    "id": "ori",
@@ -580,7 +580,7 @@
    "gruppi": [
     "thorin"
    ],
-   "descrizione": "Nato tra il 2763 e circa il 2814: la barra parte dal primo anno possibile. Muore nel 2994 nella camera di Mazarbul a Moria."
+   "descrizione": "Nato tra il 2763 e il 2814 circa. Della compagnia di Thorin. Muore nel 2994 nella camera di Mazarbul, a Moria."
   },
   {
    "id": "oin",
@@ -591,7 +591,7 @@
    "gruppi": [
     "thorin"
    ],
-   "descrizione": "Nato nel 2774, fratello di Glóin. Nella fonte la morte è «forse nel 2994 o dopo»: l'anno 2994 è dedotto dal Libro di Mazarbul e dalla tomba di Balin a Moria."
+   "descrizione": "Nato nel 2774, fratello di Glóin. Della compagnia di Thorin. Muore a Moria nel 2994: l'anno è desunto dal Libro di Mazarbul e dalla tomba di Balin."
   },
   {
    "id": "bifur",
@@ -602,7 +602,7 @@
    "gruppi": [
     "thorin"
    ],
-   "descrizione": "Nato tra il 2763 e circa il 2814: la barra parte dal primo anno possibile. La morte non è data: barra aperta."
+   "descrizione": "Nato tra il 2763 e il 2814 circa. Della compagnia di Thorin. L'anno della morte non è noto."
   },
   {
    "id": "bofur",
@@ -613,7 +613,7 @@
    "gruppi": [
     "thorin"
    ],
-   "descrizione": "Nato tra il 2763 e circa il 2814: la barra parte dal primo anno possibile. La morte non è data: barra aperta."
+   "descrizione": "Nato tra il 2763 e il 2814 circa. Della compagnia di Thorin. L'anno della morte non è noto."
   },
   {
    "id": "bombur",
@@ -624,7 +624,7 @@
    "gruppi": [
     "thorin"
    ],
-   "descrizione": "Nato tra il 2763 e circa il 2814: la barra parte dal primo anno possibile. La morte non è data: barra aperta."
+   "descrizione": "Nato tra il 2763 e il 2814 circa. Della compagnia di Thorin. L'anno della morte non è noto."
   },
   {
    "id": "reangmar",
@@ -633,7 +633,7 @@
    "morte": 3019,
    "categoria": "oscuro",
    "gruppi": [],
-   "descrizione": "Primo anno documentato: fonda Angmar nel 1300 (la nascita è «prima della S.E. 2251»). Poi capo dei Nazgûl a Minas Morgul. Cade il 15 marzo 3019 ai Campi del Pelennor."
+   "descrizione": "Uomo di Númenor, poi capo dei Nazgûl. Fonda Angmar nel 1300 e dal 2002 regna a Minas Morgul. Cade il 15 marzo 3019 ai Campi del Pelennor."
   },
   {
    "id": "azog",
@@ -642,7 +642,7 @@
    "morte": 2799,
    "categoria": "oscuro",
    "gruppi": [],
-   "descrizione": "Nato «prima del 2790»: la barra parte da quell'anno. Uccide Thrór nel 2790 e muore nel 2799 ad Azanulbizar."
+   "descrizione": "Capo degli orchi. Uccide Thrór nel 2790 e muore nel 2799 ad Azanulbizar."
   },
   {
    "id": "bolg",
@@ -651,7 +651,7 @@
    "morte": 2941,
    "categoria": "oscuro",
    "gruppi": [],
-   "descrizione": "Nato «prima del 2799»: la barra parte da quell'anno. Figlio di Azog, muore nel 2941 nella Battaglia dei Cinque Eserciti."
+   "descrizione": "Figlio di Azog. Muore nel 2941 nella Battaglia dei Cinque Eserciti."
   },
   {
    "id": "grishnakh",
@@ -660,7 +660,7 @@
    "morte": 3019,
    "categoria": "oscuro",
    "gruppi": [],
-   "descrizione": "Morto il 29 febbraio 3019 ai margini di Fangorn. Nascita non data: la barra è un punto, nel 3019."
+   "descrizione": "Muore il 29 febbraio 3019 ai margini di Fangorn."
   },
   {
    "id": "ugluk",
@@ -669,7 +669,7 @@
    "morte": 3019,
    "categoria": "oscuro",
    "gruppi": [],
-   "descrizione": "Capo degli Uruk-hai di Isengard. Morto il 29 febbraio 3019 ai margini di Fangorn. Nascita non data: la barra è un punto, nel 3019."
+   "descrizione": "Capo degli Uruk-hai di Isengard. Muore il 29 febbraio 3019 ai margini di Fangorn."
   },
   {
    "id": "shagrat",
@@ -678,7 +678,7 @@
    "morte": 3019,
    "categoria": "oscuro",
    "gruppi": [],
-   "descrizione": "Capitano di Cirith Ungol. Morto il 17 marzo 3019 a Barad-dûr. Nascita non data: la barra è un punto, nel 3019."
+   "descrizione": "Capitano di Cirith Ungol. Muore il 17 marzo 3019 a Barad-dûr."
   },
   {
    "id": "gorbag",
@@ -687,16 +687,7 @@
    "morte": 3019,
    "categoria": "oscuro",
    "gruppi": [],
-   "descrizione": "Orco di Minas Morgul. Morto il 14 marzo 3019 a Cirith Ungol. Nascita non data: la barra è un punto, nel 3019."
-  },
-  {
-   "id": "gothmog",
-   "nome": "Gothmog (Luogotenente di Morgul)",
-   "nascita": 3019,
-   "morte": 3019,
-   "categoria": "oscuro",
-   "gruppi": [],
-   "descrizione": "Luogotenente di Minas Morgul. Morto «probabilmente» il 15 marzo 3019. Nascita non data: la barra è un punto, nel 3019."
+   "descrizione": "Orco di Minas Morgul. Muore il 14 marzo 3019 a Cirith Ungol."
   },
   {
    "id": "bard",
@@ -705,7 +696,7 @@
    "morte": 2977,
    "categoria": "dale",
    "gruppi": [],
-   "descrizione": "Uccide Smaug nel 2941 (primo anno documentato: la nascita non è data). Muore nel 2977."
+   "descrizione": "Arciere di Pontelagolungo. Uccide Smaug nel 2941 e rifonda Dale. Muore nel 2977."
   },
   {
    "id": "elladan",
@@ -714,7 +705,7 @@
    "morte": null,
    "categoria": "elfi",
    "gruppi": [],
-   "descrizione": "Nato nel 130, gemello di Elrohir, figlio di Elrond. La morte non è data: barra aperta."
+   "descrizione": "Nato nel 130, gemello di Elrohir, figlio di Elrond."
   },
   {
    "id": "elrohir",
@@ -723,7 +714,7 @@
    "morte": null,
    "categoria": "elfi",
    "gruppi": [],
-   "descrizione": "Nato nel 130, gemello di Elladan, figlio di Elrond. La morte non è data: barra aperta."
+   "descrizione": "Nato nel 130, gemello di Elladan, figlio di Elrond."
   },
   {
    "id": "radagast",
@@ -732,7 +723,7 @@
    "morte": null,
    "categoria": "istari",
    "gruppi": [],
-   "descrizione": "Uno degli Istari comparsi verso il 1000 (primo anno documentato). Nessun anno di fine nelle fonti consultate: barra aperta."
+   "descrizione": "Uno degli Istari giunti nella Terra di Mezzo verso il 1000. Non si conosce la sua fine."
   },
   {
    "id": "arador",
@@ -805,7 +796,7 @@
   },
   {
    "id": "isildur",
-   "nome": "Gli eredi di Isildur (selezione)",
+   "nome": "Da Isildur ad Aragorn (selezione)",
    "colore": "#5f6f52",
    "membri": [
     "isildur",
@@ -823,6 +814,16 @@
     "thengel",
     "theoden",
     "eomer"
+   ],
+   "ordine": "elenco"
+  },
+  {
+   "id": "smaug",
+   "nome": "La morte di Smaug",
+   "colore": "#9b4a34",
+   "membri": [
+    "smaug",
+    "bard"
    ],
    "ordine": "elenco"
   }
@@ -851,7 +852,7 @@
   },
   {
    "id": "e4",
-   "nome": "Cinque Eserciti (Lo Hobbit)",
+   "nome": "Lo Hobbit",
    "da": 2941,
    "a": 2941,
    "colore": "#6b4a3a"
@@ -912,5 +913,6 @@
    "a": 2799,
    "colore": "#9b4a34"
   }
- ]
+ ],
+ "nota": "Anno 0 = fine della Seconda Era (Isildur taglia l'Anello a Sauron); gli anni della Seconda Era sono negativi. Le barre di Elfi e Maiar partono dal margine sinistro: sono nati prima. Se la nascita non è nota, la barra parte dal primo anno documentato o dal limite indicato dalle fonti. Una barra senza fine segna chi salpa per l'Ovest o muore dopo il 3021. Fonti: Appendici del Signore degli Anelli, Tolkien Gateway."
 }

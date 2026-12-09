@@ -28,10 +28,10 @@ Il pulsante **Demo Westeros** (o il link [`v3/?demo=westeros`](https://maloghign
 Il pulsante **Demo Signore degli Anelli** (o il link [`v3/?demo=lotr`](https://maloghigno.github.io/Timeline/v3/?demo=lotr)) carica la Terza Era di J. R. R. Tolkien.
 
 - Gli anni vanno da −322 a 3021. L'**anno 0** è la fine della Seconda Era (S.E. 3441, quando Isildur taglia l'Anello a Sauron): la Terza Era (T.E.) tiene i suoi anni (T.E. 1 = anno 1), gli anni della Seconda Era sono negativi (S.E. M = M − 3441) e le schede riportano la data originale.
-- Ci sono 64 personaggi, colorati per popolo (10 categorie), 7 gruppi (la Compagnia dell'Anello, l'Ultima Alleanza, Thorin e Compagnia, il Bianco Consiglio…), 12 eventi e 5 fili (i portatori dell'Anello, la stirpe di Durin, la stirpe dei Sovrintendenti, una selezione degli eredi di Isildur e dei re della Marca).
+- Ci sono 63 personaggi, colorati per popolo (10 categorie), 7 gruppi (la Compagnia dell'Anello, l'Ultima Alleanza, La spedizione a Erebor, il Bianco Consiglio…), 12 eventi e 6 fili (i portatori dell'Anello, la stirpe di Durin, la stirpe dei Sovrintendenti, da Isildur ad Aragorn, i re della Marca, la morte di Smaug).
 - **Predecessori:** per ogni re famoso c'è solo il predecessore diretto (Thengel per Théoden, Arador per Arathorn II, Thráin II e Thrór per Thorin, Eärnur per Aragorn, Ecthelion II per Denethor II).
-- **Fasce per livello:** le categorie hanno un campo facoltativo `livello` e la timeline si dispone in fasce orizzontali, dal livello più basso (in alto) al più alto. Qui Elfi e Maiar stanno in alto, poi l'Oscuro, i Nani, gli Uomini e in fondo gli Hobbit. Senza il campo, il disegno resta quello di sempre.
-- **Immortali:** la barra di Elfi e Maiar parte dal bordo sinistro (−322), perché sono nati prima; la scheda lo dice. Chi vive oltre il 3021 ha la barra aperta. Frodo, Bilbo, Gandalf, Elrond e Galadriel salpano nel 3021: non muoiono, quindi la barra è aperta.
+- **Fasce per livello:** le categorie hanno un campo facoltativo `livello` e la timeline si dispone in fasce orizzontali, dal livello più basso (in alto) al più alto. Qui Elfi e Maiar stanno in alto, poi l'Oscuro, gli Uomini, i Nani e in fondo gli Hobbit. Senza il campo, il disegno resta quello di sempre.
+- **Immortali:** la barra di Elfi e Maiar parte dal bordo sinistro (−322), perché sono nati prima; lo spiega la nota a piè di pagina. Chi vive oltre il 3021 ha la barra aperta. Frodo, Bilbo, Gandalf, Elrond e Galadriel salpano nel 3021: non muoiono, quindi la barra è aperta.
 - Le date vengono da [Tolkien Gateway](https://tolkiengateway.net) e dalle Appendici del libro. Scelte, fonti e personaggi esclusi sono in [`../appunti/signore-degli-anelli.md`](../appunti/signore-degli-anelli.md).
 - File: [`demo/lotr.json`](demo/lotr.json).
 
@@ -51,5 +51,5 @@ Il pulsante **Demo Signore degli Anelli** (o il link [`v3/?demo=lotr`](https://m
 }
 ```
 
-`morte: null` = ancora in vita. `livello` (numero intero, facoltativo) mette le categorie in fasce orizzontali: il più basso sta in alto. Per i fili, `ordine` vale `"nascita"` (i membri collegati per anno di nascita, predefinito) oppure `"elenco"` (nell'ordine di `membri`, per esempio una successione al trono). Gli id sono stringhe a scelta, uniche; i colori sono esadecimali `#rrggbb`.
+`morte: null` = ancora in vita. `nota` (testo facoltativo, fino a 700 caratteri) compare a piè di pagina: serve a dichiarare le convenzioni sulle date e le fonti. `livello` (numero intero, facoltativo) mette le categorie in fasce orizzontali: il più basso sta in alto. Per i fili, `ordine` vale `"nascita"` (i membri collegati per anno di nascita, predefinito) oppure `"elenco"` (nell'ordine di `membri`, per esempio una successione al trono). Gli id sono stringhe a scelta, uniche; i colori sono esadecimali `#rrggbb`.
 In importazione i dati vengono controllati: un file non valido viene rifiutato con il motivo.

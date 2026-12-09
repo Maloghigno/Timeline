@@ -362,6 +362,8 @@
       rOff += r.righe + 1;
     });
     out.righe = rOff - 1;
+    var perId = {}; out.persone.forEach(function (p) { perId[p.id] = p; });
+    out.persone = personaggi.map(function (p) { return perId[p.id]; });   // stesso ordine dell'input: l'indice serve a chi disegna
     return out;
   }
 

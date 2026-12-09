@@ -254,7 +254,7 @@
    "morte": 221,
    "categoria": "targaryen",
    "gruppi": [],
-   "descrizione": "Re 209–221 AC. Nato tra il 172 e il 176 AC: la barra parte dal 172."
+   "descrizione": "Re 209–221 AC. Nato tra il 172 e il 176 AC."
   },
   {
    "id": "maekar1",
@@ -325,7 +325,7 @@
    "morte": 282,
    "categoria": "stark",
    "gruppi": [],
-   "descrizione": "Lord di Grande Inverno. Nato tra il 230 e il 250 AC (data incerta): la barra parte dal 230."
+   "descrizione": "Lord di Grande Inverno. Nato tra il 230 e il 250 AC (data incerta)."
   },
   {
    "id": "eddard",
@@ -345,7 +345,7 @@
    "morte": 283,
    "categoria": "stark",
    "gruppi": [],
-   "descrizione": "Nata nel 266 o 267 AC: la barra parte dal 266. Il suo rapimento da parte di Rhaegar scatena la ribellione."
+   "descrizione": "Nata nel 266 o 267 AC. Il suo rapimento da parte di Rhaegar scatena la ribellione."
   },
   {
    "id": "robb",
@@ -365,7 +365,7 @@
    "morte": null,
    "categoria": "stark",
    "gruppi": [],
-   "descrizione": "Bastardo di Grande Inverno, Lord Comandante dei Guardiani della notte. La fonte non dà una data di morte: destino aperto alla fine dei romanzi."
+   "descrizione": "Bastardo di Grande Inverno, Lord Comandante dei Guardiani della notte. Alla fine dei romanzi pubblicati il suo destino è ancora aperto."
   },
   {
    "id": "robert1",
@@ -407,7 +407,7 @@
    "gruppi": [
     "conquista"
    ],
-   "descrizione": "Nato prima del 114 BC (la barra parte da lì, per convenzione). Cavalieri: Aegon I, Maegor I, Aerea, Viserys I. Muore di vecchiaia nel 94 AC."
+   "descrizione": "Nato prima del 114 BC. Cavalieri: Aegon I, Maegor I, Aerea, Viserys I. Muore di vecchiaia nel 94 AC."
   },
   {
    "id": "vhagar",
@@ -430,7 +430,7 @@
    "gruppi": [
     "conquista"
    ],
-   "descrizione": "Nata tra il 114 BC e la Conquista (la barra parte dal 114 BC). Cavaliera: la regina Rhaenys. Muore nella Prima guerra dorniana."
+   "descrizione": "Nata tra il 114 BC e la Conquista. Cavaliera: la regina Rhaenys. Muore nella Prima guerra dorniana."
   },
   {
    "id": "quicksilver",
@@ -450,7 +450,7 @@
    "gruppi": [
     "neri"
    ],
-   "descrizione": "Nato tra il 114 e il 120 AC (la barra parte dal 114). Cavaliere: Jacaerys Velaryon."
+   "descrizione": "Nato tra il 114 e il 120 AC. Cavaliere: Jacaerys Velaryon."
   },
   {
    "id": "arrax",
@@ -461,7 +461,7 @@
    "gruppi": [
     "neri"
    ],
-   "descrizione": "Nato tra il 115 e il 120 AC (la barra parte dal 115). Cavaliere: Lucerys Velaryon. Ucciso da Vhagar."
+   "descrizione": "Nato tra il 115 e il 120 AC. Cavaliere: Lucerys Velaryon. Ucciso da Vhagar."
   },
   {
    "id": "tyraxes",
@@ -472,7 +472,7 @@
    "gruppi": [
     "neri"
    ],
-   "descrizione": "Nato tra il 117 e il 120 AC (la barra parte dal 117). Cavaliere: Joffrey Velaryon."
+   "descrizione": "Nato tra il 117 e il 120 AC. Cavaliere: Joffrey Velaryon."
   },
   {
    "id": "stormcloud",
@@ -481,7 +481,7 @@
    "morte": 130,
    "categoria": "draghi",
    "gruppi": [],
-   "descrizione": "Nato tra il 120 e il 129 AC (la barra parte dal 120). Cavaliere: Aegon il Giovane, poi Aegon III. Muore poche ore dopo l'unico volo."
+   "descrizione": "Nato tra il 120 e il 129 AC. Cavaliere: Aegon il Giovane, poi Aegon III. Muore poche ore dopo l'unico volo."
   },
   {
    "id": "morning",
@@ -490,7 +490,7 @@
    "morte": 153,
    "categoria": "draghi",
    "gruppi": [],
-   "descrizione": "Nata durante la Danza dei Draghi (129–131 AC), morta entro il 153 AC: barra approssimata. Cavaliera: Rhaena Targaryen."
+   "descrizione": "Nata durante la Danza dei Draghi (129–131 AC) e morta entro il 153 AC. Cavaliera: Rhaena Targaryen."
   },
   {
    "id": "drogon",
@@ -499,7 +499,7 @@
    "morte": null,
    "categoria": "draghi",
    "gruppi": [],
-   "descrizione": "Nato dalla pira funebre di Khal Drogo, alla fine di A Game of Thrones (298–299 AC: anno non indicato dalla fonte). Draghi di Daenerys, vivi alla fine dei romanzi pubblicati."
+   "descrizione": "Nato dalla pira funebre di Khal Drogo, alla fine di A Game of Thrones (298–299 AC). Uno dei tre draghi di Daenerys, vivo alla fine dei romanzi pubblicati."
   },
   {
    "id": "rhaegal",
@@ -508,7 +508,7 @@
    "morte": null,
    "categoria": "draghi",
    "gruppi": [],
-   "descrizione": "Nato dalla pira funebre di Khal Drogo, alla fine di A Game of Thrones (298–299 AC: anno non indicato dalla fonte). Draghi di Daenerys, vivi alla fine dei romanzi pubblicati."
+   "descrizione": "Nato dalla pira funebre di Khal Drogo, alla fine di A Game of Thrones (298–299 AC). Uno dei tre draghi di Daenerys, vivo alla fine dei romanzi pubblicati."
   },
   {
    "id": "viserion",
@@ -517,7 +517,7 @@
    "morte": null,
    "categoria": "draghi",
    "gruppi": [],
-   "descrizione": "Nato dalla pira funebre di Khal Drogo, alla fine di A Game of Thrones (298–299 AC: anno non indicato dalla fonte). Draghi di Daenerys, vivi alla fine dei romanzi pubblicati."
+   "descrizione": "Nato dalla pira funebre di Khal Drogo, alla fine di A Game of Thrones (298–299 AC). Uno dei tre draghi di Daenerys, vivo alla fine dei romanzi pubblicati."
   },
   {
    "id": "rhaenys",
@@ -590,7 +590,7 @@
    "gruppi": [
     "neri"
    ],
-   "descrizione": "Figlia di Daemon e Laena. Cavalca Moondancer. Morta tra il 136 e il 176 AC: la barra finisce al 136."
+   "descrizione": "Figlia di Daemon e Laena. Cavalca Moondancer. Morta tra il 136 e il 176 AC."
   },
   {
    "id": "alicent",
@@ -612,7 +612,7 @@
    "gruppi": [
     "verdi"
    ],
-   "descrizione": "Primo Cavaliere di tre re. Nato nel 76 AC o prima: la barra parte dal 76."
+   "descrizione": "Primo Cavaliere di tre re. Nato nel 76 AC o prima."
   },
   {
    "id": "criston",
@@ -654,7 +654,7 @@
    "morte": 120,
    "categoria": "altri",
    "gruppi": [],
-   "descrizione": "Spezzaossa. Presunto padre dei figli di Rhaenyra. Nato nel 90 AC o prima: la barra parte dal 90."
+   "descrizione": "Spezzaossa. Presunto padre dei figli di Rhaenyra. Nato nel 90 AC o prima."
   },
   {
    "id": "dunk",
@@ -676,7 +676,7 @@
    "gruppi": [
     "dunkegg"
    ],
-   "descrizione": "Il cavaliere errante che cresce Dunk. Nato tra il 149 e il 153 AC: la barra parte dal 149."
+   "descrizione": "Il cavaliere errante che cresce Dunk. Nato tra il 149 e il 153 AC."
   },
   {
    "id": "baelor_spezzalancia",
@@ -698,7 +698,7 @@
    "gruppi": [
     "dunkegg"
    ],
-   "descrizione": "Fratello di Egg. Nato tra il 191 e il 194 AC: la barra parte dal 191."
+   "descrizione": "Fratello di Egg. Nato tra il 191 e il 194 AC."
   },
   {
    "id": "bloodraven",
@@ -710,7 +710,7 @@
     "dunkegg",
     "blackfyre"
    ],
-   "descrizione": "Bastardo di Aegon IV, Primo Cavaliere. Scompare oltre la Barriera nel 252 AC e nei romanzi è vivo come il corvo con tre occhi: barra aperta."
+   "descrizione": "Bastardo di Aegon IV, Primo Cavaliere. Scompare oltre la Barriera nel 252 AC e nei romanzi è vivo come il corvo con tre occhi."
   },
   {
    "id": "blackfyre",
@@ -732,7 +732,7 @@
    "gruppi": [
     "dunkegg"
    ],
-   "descrizione": "La Tempesta che Ride. Nato tra il 174 e il 194 AC, morto tra il 239 e il 245: la barra usa i primi anni dei due intervalli."
+   "descrizione": "La Tempesta che Ride. Nato tra il 174 e il 194 AC, morto tra il 239 e il 245."
   },
   {
    "id": "tywin",
@@ -796,7 +796,7 @@
    "gruppi": [
     "neri"
    ],
-   "descrizione": "Nato nel 72 AC o prima (la barra parte dal 72, anno in cui è già un drago giovane di taglia da cavalcare). Cavalieri: Aemon Targaryen, poi Daemon. Muore al Gods Eye."
+   "descrizione": "Nato nel 72 AC o prima, già un drago giovane di taglia da cavalcare. Cavalieri: Aemon Targaryen, poi Daemon. Muore al Gods Eye."
   },
   {
    "id": "syrax",
@@ -807,7 +807,7 @@
    "gruppi": [
     "neri"
    ],
-   "descrizione": "Anno di nascita non indicato dalla fonte: la barra parte dal 104 AC, quando Rhaenyra la reclama. Unica cavaliera: Rhaenyra. Muore nella Fossa del Drago."
+   "descrizione": "Anno di nascita non indicato dalla fonte; nel 104 AC Rhaenyra la reclama. Unica cavaliera: Rhaenyra. Muore nella Fossa del Drago."
   },
   {
    "id": "sunfyre",
@@ -818,7 +818,7 @@
    "gruppi": [
     "verdi"
    ],
-   "descrizione": "Nato prima del 120 AC (la barra parte dal 120). Cavaliere: Aegon II. Muore a Roccia del Drago."
+   "descrizione": "Nato prima del 120 AC. Cavaliere: Aegon II. Muore a Roccia del Drago."
   },
   {
    "id": "vermithor",
@@ -840,7 +840,7 @@
    "gruppi": [
     "verdi"
    ],
-   "descrizione": "Nata nel 32 AC o poco prima (la barra parte dal 32). Cavaliere: Rhaena Targaryen, poi Helaena. Muore nella Fossa del Drago."
+   "descrizione": "Nata nel 32 AC o poco prima. Cavaliere: Rhaena Targaryen, poi Helaena. Muore nella Fossa del Drago."
   },
   {
    "id": "meleys",
@@ -851,7 +851,7 @@
    "gruppi": [
     "neri"
    ],
-   "descrizione": "Nata prima del 75 AC (la barra parte dal 75, quando Alyssa la reclama). Cavaliere: Alyssa Targaryen, poi Rhaenys (87 AC). Muore a Rook's Rest."
+   "descrizione": "Nata prima del 75 AC, quando Alyssa la reclama. Cavaliere: Alyssa Targaryen, poi Rhaenys (87 AC). Muore a Rook's Rest."
   },
   {
    "id": "seasmoke",
@@ -862,7 +862,7 @@
    "gruppi": [
     "neri"
    ],
-   "descrizione": "Nato nel 101 AC o prima (la barra parte dal 101). Cavalieri: Laenor Velaryon, poi Addam di Hull. Muore a Tumbleton."
+   "descrizione": "Nato nel 101 AC o prima. Cavalieri: Laenor Velaryon, poi Addam di Hull. Muore a Tumbleton."
   },
   {
    "id": "tessarion",
@@ -873,7 +873,7 @@
    "gruppi": [
     "verdi"
    ],
-   "descrizione": "Nata nel 120 AC o prima (la barra parte dal 120). Cavaliere: Daeron Targaryen. Muore a Tumbleton."
+   "descrizione": "Nata nel 120 AC o prima. Cavaliere: Daeron Targaryen. Muore a Tumbleton."
   },
   {
    "id": "silverwing",
@@ -884,7 +884,7 @@
    "gruppi": [
     "verdi"
    ],
-   "descrizione": "Nata tra il 36 e il 42 AC e morta tra il 136 e il 153 AC: la barra usa i primi anni dei due intervalli, quindi è approssimata. Cavaliere: Alysanne Targaryen, poi Ulf White durante la Danza."
+   "descrizione": "Nata tra il 36 e il 42 AC e morta tra il 136 e il 153 AC. Cavaliere: Alysanne Targaryen, poi Ulf White durante la Danza."
   }
  ],
  "fili": [
@@ -1026,5 +1026,6 @@
    "a": 300,
    "colore": "#9b4a34"
   }
- ]
+ ],
+ "nota": "Dove la fonte dà solo un intervallo o un limite («nato prima del…»), la barra parte dal primo anno indicato. La barra senza fine appartiene a chi è vivo alla fine dei romanzi pubblicati. Fonti: A Wiki of Ice and Fire, Fuoco e sangue."
 }
