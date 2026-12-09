@@ -84,7 +84,7 @@
     var minimo = minimoTeorico(P);
 
     // ---- gruppi ----
-    var G = gruppi.map(function (g, k) { return { id: g.id, k: k, nome: g.nome, colore: g.colore, membri: [] }; });
+    var G = gruppi.map(function (g, k) { return { id: g.id, k: k, nome: g.nome, colore: g.colore, compatto: !!g.compatto, membri: [] }; });
     var gIdx = {}; G.forEach(function (g) { gIdx[g.id] = g.k; });
     P.forEach(function (p) { p.gruppi = p.gruppi.filter(function (id) { return gIdx[id] != null; }).slice(0, 2); });
     var condivisi = [], soli = [];
@@ -95,6 +95,12 @@
       if (p.gk.length === 0) soli.push(p);
     });
     var NG = G.length;
+    // gruppo "compatto" (facoltativo): chi sta in due gruppi di cui uno solo e' compatto viene posato nel blocco compatto
+    condivisi.forEach(function (p) {
+      var c0 = G[p.gk[0]].compatto, c1 = G[p.gk[1]].compatto;
+      p.fisso = c0 !== c1 ? (c0 ? p.gk[0] : p.gk[1]) : null;
+    });
+    var mobili = condivisi.filter(function (p) { return p.fisso == null; });
     var W = []; for (var a1 = 0; a1 < NG; a1++) { W.push(new Array(NG).fill(0)); }
     condivisi.forEach(function (p) { W[p.gk[0]][p.gk[1]]++; W[p.gk[1]][p.gk[0]]++; });
     G.forEach(function (g) {
@@ -192,6 +198,7 @@
       var m = (p.a + p.d) / 2;
       var g0 = G[p.gk[0]], g1 = G[p.gk[1]];
       scelta[p.i] = Math.abs(g0.picco - m) <= Math.abs(g1.picco - m) ? p.gk[0] : p.gk[1];
+      if (p.fisso != null) scelta[p.i] = p.fisso;
     });
     var corrente = decodifica(ordine, scelta);
     var migliore = { ordine: ordine.slice(), scelta: scelta.slice(), ris: corrente };
@@ -201,14 +208,14 @@
       var T = 3 * Math.pow(0.02, it / Math.max(1, ITER - 1));
       var nOrd = ordine.slice(), nSc = scelta.slice();
       var r = rnd();
-      if (r < 0.5 || !condivisi.length) {
+      if (r < 0.5 || !mobili.length) {
         var i1 = Math.floor(rnd() * NG), j1 = Math.floor(rnd() * NG);
         var el = nOrd.splice(i1, 1)[0]; nOrd.splice(j1, 0, el);
       } else if (r < 0.75) {
         var i2 = Math.floor(rnd() * NG), j2 = Math.floor(rnd() * NG);
         var tmp = nOrd[i2]; nOrd[i2] = nOrd[j2]; nOrd[j2] = tmp;
       } else {
-        var p = condivisi[Math.floor(rnd() * condivisi.length)];
+        var p = mobili[Math.floor(rnd() * mobili.length)];
         nSc[p.i] = nSc[p.i] === p.gk[0] ? p.gk[1] : p.gk[0];
       }
       var ris = decodifica(nOrd, nSc);

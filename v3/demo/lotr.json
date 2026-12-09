@@ -58,7 +58,8 @@
   {
    "id": "compagnia",
    "nome": "La Compagnia dell'Anello",
-   "colore": "#d4a03a"
+   "colore": "#d4a03a",
+   "compatto": true
   },
   {
    "id": "thorin",
@@ -84,11 +85,6 @@
    "id": "duned",
    "nome": "Dúnedain del Nord",
    "colore": "#7a9a6a"
-  },
-  {
-   "id": "ultima",
-   "nome": "L'Ultima Alleanza",
-   "colore": "#9a7ab8"
   }
  ],
  "personaggi": [
@@ -436,37 +432,13 @@
    "descrizione": "Nato il 1° marzo 2931. Capo dei Dúnedain dal 2933, re di Gondor e Arnor dal 3019. Muore nella Quarta Era, nell'anno 120."
   },
   {
-   "id": "elendil",
-   "nome": "Elendil",
-   "nascita": -322,
-   "morte": 0,
-   "categoria": "numenor",
-   "gruppi": [
-    "ultima"
-   ],
-   "descrizione": "Nato nella S.E. 3119, morto nella S.E. 3441 (anno 0) all'assedio di Barad-dûr. Alto Re di Arnor e Gondor."
-  },
-  {
    "id": "isildur",
    "nome": "Isildur",
    "nascita": -232,
    "morte": 2,
    "categoria": "numenor",
-   "gruppi": [
-    "ultima"
-   ],
+   "gruppi": [],
    "descrizione": "Nato nella S.E. 3209. Nell'anno 0 (S.E. 3441) taglia l'Anello dalla mano di Sauron. Muore il 5 ottobre del 2 T.E. ai Campi Iridati."
-  },
-  {
-   "id": "anarion",
-   "nome": "Anárion",
-   "nascita": -222,
-   "morte": -1,
-   "categoria": "numenor",
-   "gruppi": [
-    "ultima"
-   ],
-   "descrizione": "Nato nella S.E. 3219, morto nella S.E. 3440 (anno −1) durante l'assedio di Barad-dûr. Fratello di Isildur, re di Gondor."
   },
   {
    "id": "gilgalad",
@@ -474,9 +446,7 @@
    "nascita": -322,
    "morte": 0,
    "categoria": "elfi",
-   "gruppi": [
-    "ultima"
-   ],
+   "gruppi": [],
    "descrizione": "Ultimo Alto Re dei Noldor, nato nella Prima Era. Muore nella S.E. 3441 (anno 0) all'assedio di Barad-dûr."
   },
   {
@@ -682,11 +652,11 @@
   {
    "id": "bard",
    "nome": "Bard l'Arciere",
-   "nascita": 2902,
+   "nascita": 2911,
    "morte": 2977,
    "categoria": "dale",
    "gruppi": [],
-   "descrizione": "Arciere di Pontelagolungo, nato intorno al 2902 (stima). Uccide Smaug nel 2941 e rifonda Dale. Muore nel 2977."
+   "descrizione": "Arciere di Pontelagolungo; nel 2941 uccide Smaug, a circa 30 anni (ipotesi: la nascita è stimata di conseguenza, nel 2911). Rifonda Dale. Muore nel 2977."
   },
   {
    "id": "elladan",
@@ -893,5 +863,5 @@
    "colore": "#9b4a34"
   }
  ],
- "nota": "Anno 0 = fine della Seconda Era (Isildur taglia l'Anello a Sauron); gli anni della Seconda Era sono negativi. Le barre di Elfi e Maiar partono dal margine sinistro: sono nati prima. Dove la nascita non è nota si usa il limite indicato dalle fonti (per esempio «prima del 2790»); il Re stregone compare dal 1300, anno della fondazione di Angmar; per gli orchi e per Bard è una stima, con una vita media supposta di 100 anni per gli orchi e 75 per gli Uomini. Una barra senza fine segna chi salpa per l'Ovest o muore dopo il 3021. Fonti: Appendici del Signore degli Anelli, Tolkien Gateway."
+ "nota": "Anno 0 = fine della Seconda Era (Isildur taglia l'Anello a Sauron); gli anni della Seconda Era sono negativi. Le barre di Elfi e Maiar partono dal margine sinistro: sono nati prima. Dove la nascita non è nota si usa il limite indicato dalle fonti (per esempio «prima del 2790»); il Re stregone compare dal 1300, anno della fondazione di Angmar; per gli orchi e per Bard è una stima: vita media supposta di 100 anni per gli orchi (mai meno di 40) e 75 per gli Uomini; si suppone inoltre che Bard avesse 30 anni quando uccise Smaug. Una barra senza fine segna chi salpa per l'Ovest o muore dopo il 3021. Fonti: Appendici del Signore degli Anelli, Tolkien Gateway."
 }

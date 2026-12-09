@@ -190,7 +190,7 @@
     arr('categorie').forEach(function (c) { var rc = { id: nuovoId('c', c && c.id), nome: testo(c && c.nome, 60) || 'Categoria', colore: colore(c && c.colore, PAL_CAT[0]) };
       if (c && Number.isInteger(c.livello) && Math.abs(c.livello) <= 999) rc.livello = c.livello;   // facoltativo: fascia verticale (piu' basso = piu' in alto)
       out.categorie.push(rc); });
-    arr('gruppi').forEach(function (g) { out.gruppi.push({ id: nuovoId('g', g && g.id), nome: testo(g && g.nome, 60) || 'Gruppo', colore: colore(g && g.colore, PALETTE[0]) }); });
+    arr('gruppi').forEach(function (g) { out.gruppi.push({ id: nuovoId('g', g && g.id), nome: testo(g && g.nome, 60) || 'Gruppo', colore: colore(g && g.colore, PALETTE[0]), compatto: !!(g && g.compatto) }); });
     arr('personaggi').forEach(function (p, i) {
       p = p || {};
       var nome = testo(p.nome, 80).trim();
