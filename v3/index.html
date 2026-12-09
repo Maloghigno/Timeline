@@ -100,6 +100,7 @@
     <button id="b-nuovo">Nuovo</button>
     <button id="b-esempio">Esempio</button>
     <button id="b-demo" title="Il mondo delle Cronache del ghiaccio e del fuoco, dati verificati">Demo Westeros</button>
+    <button id="b-lotr" title="La Terza Era del Signore degli Anelli, dati verificati">Demo Signore degli Anelli</button>
     <button id="b-importa">Importa JSON</button>
     <button id="b-esporta" class="primario">Esporta JSON</button>
     <input id="file" type="file" accept=".json,application/json" hidden>
@@ -124,7 +125,7 @@
     <div id="vuoto">
       <h2>Una pagina bianca, come all'inizio di ogni libro</h2>
       <p>Aggiungi il primo personaggio dal pannello «Dati», oppure guarda come funziona con un piccolo regno inventato.</p>
-      <div><button class="primario" id="v-aggiungi">Aggiungi un personaggio</button> <button id="v-esempio">Carica l'esempio</button> <button id="v-demo">Demo Westeros</button></div>
+      <div><button class="primario" id="v-aggiungi">Aggiungi un personaggio</button> <button id="v-esempio">Carica l'esempio</button> <button id="v-demo">Demo Westeros</button> <button id="v-lotr">Demo Signore degli Anelli</button></div>
     </div>
   </div>
   <aside id="pannello">
@@ -297,15 +298,18 @@
   document.getElementById('b-nuovo').addEventListener('click', function () { if (conferma('Svuotare tutto e ricominciare? Se non hai esportato il JSON, i dati attuali si perdono.')) carica(vuoti()); });
   document.getElementById('b-esempio').addEventListener('click', function () { if (conferma('Sostituire i dati attuali con l\'esempio? Se non hai esportato il JSON, si perdono.')) esempio(); });
   document.getElementById('v-esempio').addEventListener('click', esempio);
-  // demo: Westeros (dati in demo/westeros.json); serve una pagina servita via http(s), da file:// il browser blocca la lettura
-  function demo(chiedi) {
-    if (chiedi && !conferma('Sostituire i dati attuali con la demo di Westeros? Se non hai esportato il JSON, si perdono.')) return;
-    fetch('demo/westeros.json').then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+  // demo: Westeros e Il Signore degli Anelli (dati in demo/<id>.json); serve una pagina servita via http(s), da file:// il browser blocca la lettura
+  function demo(chiedi, id, nome) {
+    id = id || 'westeros'; nome = nome || 'Westeros';
+    if (chiedi && !conferma('Sostituire i dati attuali con la demo ' + nome + '? Se non hai esportato il JSON, si perdono.')) return;
+    fetch('demo/' + id + '.json').then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
       .then(function (o) { carica(pulisci(o)); })
-      .catch(function (e) { window.alert('La demo non si carica da qui (' + e.message + '). Online funziona; aprendo il file dal computer usa «Importa JSON» con v3/demo/westeros.json.'); });
+      .catch(function (e) { window.alert('La demo non si carica da qui (' + e.message + '). Online funziona; aprendo il file dal computer usa «Importa JSON» con v3/demo/' + id + '.json.'); });
   }
   document.getElementById('b-demo').addEventListener('click', function () { demo(true); });
   document.getElementById('v-demo').addEventListener('click', function () { demo(false); });
+  document.getElementById('b-lotr').addEventListener('click', function () { demo(true, 'lotr', 'Il Signore degli Anelli'); });
+  document.getElementById('v-lotr').addEventListener('click', function () { demo(false, 'lotr', 'Il Signore degli Anelli'); });
   document.getElementById('v-aggiungi').addEventListener('click', function () { ui.tab = 'personaggi'; ui.modifica = { tipo: 'personaggi', id: null }; apriPannello(); pannello(); });
   document.getElementById('b-esporta').addEventListener('click', esporta);
   document.getElementById('b-importa').addEventListener('click', function () { document.getElementById('file').click(); });
@@ -680,6 +684,7 @@
   window.addEventListener('resize', function () { ridisegna(true); });
   tutto();
   if (/[?&]demo=westeros\b/.test(location.search)) demo(true);
+  else if (/[?&]demo=lotr\b/.test(location.search)) demo(true, 'lotr', 'Il Signore degli Anelli');
   window.__v3 = { get dati() { return D; }, get layout() { return L; }, ui: ui, pulisci: pulisci };
 })();
 </script>

@@ -1,0 +1,508 @@
+{
+ "versione": 3,
+ "titolo": "Il Signore degli Anelli: la Terza Era (2400–3021)",
+ "suffisso": "T.E.",
+ "categorie": [
+  {
+   "id": "hobbit",
+   "nome": "Hobbit",
+   "colore": "#6a8f3d"
+  },
+  {
+   "id": "nani",
+   "nome": "Nani",
+   "colore": "#8a5a2e"
+  },
+  {
+   "id": "elfi",
+   "nome": "Elfi",
+   "colore": "#3f8f9a"
+  },
+  {
+   "id": "istari",
+   "nome": "Maiar e Istari",
+   "colore": "#7e7ab0"
+  },
+  {
+   "id": "oscuro",
+   "nome": "L'Oscuro e i suoi servi",
+   "colore": "#2a1a1a"
+  },
+  {
+   "id": "gondor",
+   "nome": "Uomini di Gondor",
+   "colore": "#4a6fa5"
+  },
+  {
+   "id": "rohan",
+   "nome": "Rohirrim",
+   "colore": "#b8862b"
+  },
+  {
+   "id": "nord",
+   "nome": "Dúnedain del Nord",
+   "colore": "#5f6f52"
+  }
+ ],
+ "gruppi": [
+  {
+   "id": "compagnia",
+   "nome": "La Compagnia dell'Anello",
+   "colore": "#d4a03a"
+  },
+  {
+   "id": "thorin",
+   "nome": "Thorin e Compagnia",
+   "colore": "#a8683a"
+  },
+  {
+   "id": "consiglio",
+   "nome": "Il Bianco Consiglio",
+   "colore": "#8c8fc4"
+  },
+  {
+   "id": "gondorg",
+   "nome": "Casa dei Sovrintendenti",
+   "colore": "#4d8aa6"
+  },
+  {
+   "id": "rohang",
+   "nome": "Casa di Eorl (Rohan)",
+   "colore": "#c9a24a"
+  },
+  {
+   "id": "duned",
+   "nome": "Dúnedain del Nord",
+   "colore": "#7a9a6a"
+  }
+ ],
+ "personaggi": [
+  {
+   "id": "bilbo",
+   "nome": "Bilbo Baggins",
+   "nascita": 2890,
+   "morte": 3021,
+   "categoria": "hobbit",
+   "gruppi": [
+    "thorin"
+   ],
+   "descrizione": "Nato nel 2890. Trova l'Anello nel 2941 (Lo Hobbit), lo lascia a Frodo nel 3001. Lascia la Terra di Mezzo nel 3021 con Frodo e gli Elfi; la barra si ferma lì."
+  },
+  {
+   "id": "frodo",
+   "nome": "Frodo Baggins",
+   "nascita": 2968,
+   "morte": 3021,
+   "categoria": "hobbit",
+   "gruppi": [
+    "compagnia"
+   ],
+   "descrizione": "Nato il 22 settembre 2968. Portatore dell'Anello nel 3018–3019. Lascia la Terra di Mezzo il 29 settembre 3021."
+  },
+  {
+   "id": "sam",
+   "nome": "Samvise Gamgee",
+   "nascita": 2980,
+   "morte": null,
+   "categoria": "hobbit",
+   "gruppi": [
+    "compagnia"
+   ],
+   "descrizione": "Nato nel 2980. Compagno di Frodo fino al Monte Fato. La barra resta aperta: muore (o salpa) nella Quarta Era, oltre la timeline."
+  },
+  {
+   "id": "merry",
+   "nome": "Meriadoc Brandibuck (Merry)",
+   "nascita": 2982,
+   "morte": null,
+   "categoria": "hobbit",
+   "gruppi": [
+    "compagnia"
+   ],
+   "descrizione": "Nato all'inizio del 2982. Combatte ai Campi del Pelennor con Éowyn. Muore nella Quarta Era (tra il 63 e il 120), oltre la timeline."
+  },
+  {
+   "id": "pippin",
+   "nome": "Peregrino Tuc (Pipino)",
+   "nascita": 2990,
+   "morte": null,
+   "categoria": "hobbit",
+   "gruppi": [
+    "compagnia"
+   ],
+   "descrizione": "Nato nella primavera del 2990, il più giovane della Compagnia. Muore nella Quarta Era (tra il 63 e il 120), oltre la timeline."
+  },
+  {
+   "id": "gollum",
+   "nome": "Gollum (Sméagol)",
+   "nascita": 2430,
+   "morte": 3019,
+   "categoria": "hobbit",
+   "gruppi": [],
+   "descrizione": "Nato verso il 2430 (la fonte dà «c.»). Uccide Déagol per l'Anello nel 2463. Muore il 25 marzo 3019 nelle Fenditure del Fato, con l'Anello."
+  },
+  {
+   "id": "thorin",
+   "nome": "Thorin Scudodiquercia",
+   "nascita": 2746,
+   "morte": 2941,
+   "categoria": "nani",
+   "gruppi": [
+    "thorin"
+   ],
+   "descrizione": "Nato nel 2746, re dei Nani dal 2850. Muore nel 2941 nella Battaglia dei Cinque Eserciti."
+  },
+  {
+   "id": "balin",
+   "nome": "Balin",
+   "nascita": 2763,
+   "morte": 2994,
+   "categoria": "nani",
+   "gruppi": [
+    "thorin"
+   ],
+   "descrizione": "Nato nel 2763. Con Thorin nel 2941; muore il 10 novembre 2994 a Moria."
+  },
+  {
+   "id": "gloin",
+   "nome": "Glóin",
+   "nascita": 2783,
+   "morte": null,
+   "categoria": "nani",
+   "gruppi": [
+    "thorin"
+   ],
+   "descrizione": "Nato nel 2783, padre di Gimli. Con Thorin nel 2941; muore nel 15 della Quarta Era a Erebor, oltre la timeline."
+  },
+  {
+   "id": "dain",
+   "nome": "Dáin Piediferro",
+   "nascita": 2767,
+   "morte": 3019,
+   "categoria": "nani",
+   "gruppi": [],
+   "descrizione": "Nato nel 2767, re sotto la Montagna dal 2941. Cade il 17 marzo 3019 alla Battaglia di Dale."
+  },
+  {
+   "id": "gimli",
+   "nome": "Gimli",
+   "nascita": 2879,
+   "morte": null,
+   "categoria": "nani",
+   "gruppi": [
+    "compagnia"
+   ],
+   "descrizione": "Nato nel 2879, figlio di Glóin. Nella Compagnia. La barra resta aperta: la fonte consultata non dà l'anno della morte (Quarta Era, oltre la timeline)."
+  },
+  {
+   "id": "elrond",
+   "nome": "Elrond",
+   "nascita": 2400,
+   "morte": 3021,
+   "categoria": "elfi",
+   "gruppi": [
+    "consiglio"
+   ],
+   "descrizione": "La barra parte dal limite sinistro della timeline (2400 T.E.): è nato prima. Signore di Granburrone. Lascia la Terra di Mezzo il 29 settembre 3021."
+  },
+  {
+   "id": "galadriel",
+   "nome": "Galadriel",
+   "nascita": 2400,
+   "morte": 3021,
+   "categoria": "elfi",
+   "gruppi": [
+    "consiglio"
+   ],
+   "descrizione": "La barra parte dal limite sinistro della timeline (2400 T.E.): è nato prima. Dama di Lórien. Lascia la Terra di Mezzo nel 3021."
+  },
+  {
+   "id": "celeborn",
+   "nome": "Celeborn",
+   "nascita": 2400,
+   "morte": null,
+   "categoria": "elfi",
+   "gruppi": [
+    "consiglio"
+   ],
+   "descrizione": "La barra parte dal limite sinistro della timeline (2400 T.E.): è nato prima. Signore di Lórien. Nel 3019 lascia Lórien con Galadriel; la barra resta aperta."
+  },
+  {
+   "id": "thranduil",
+   "nome": "Thranduil",
+   "nascita": 2400,
+   "morte": null,
+   "categoria": "elfi",
+   "gruppi": [],
+   "descrizione": "La barra parte dal limite sinistro della timeline (2400 T.E.): è nato prima. Re degli Elfi del Reame Boscoso, padre di Legolas. Nessuna data di partenza nella fonte."
+  },
+  {
+   "id": "legolas",
+   "nome": "Legolas",
+   "nascita": 2400,
+   "morte": null,
+   "categoria": "elfi",
+   "gruppi": [
+    "compagnia"
+   ],
+   "descrizione": "La barra parte dal limite sinistro della timeline (2400 T.E.): è nato prima. Principe del Reame Boscoso, nella Compagnia. La fonte non dà l'anno di nascita; parte per l'Ovest nel 120 della Quarta Era, oltre la timeline."
+  },
+  {
+   "id": "arwen",
+   "nome": "Arwen",
+   "nascita": 2400,
+   "morte": null,
+   "categoria": "elfi",
+   "gruppi": [],
+   "descrizione": "La barra parte dal limite sinistro della timeline (2400 T.E.): è nato prima. Nata nel 241. Nel 2980 si promette ad Aragorn a Cerin Amroth. Sposa Aragorn nel 3019. Muore il 1° marzo del 121 della Quarta Era, oltre la timeline."
+  },
+  {
+   "id": "gandalf",
+   "nome": "Gandalf il Grigio",
+   "nascita": 2400,
+   "morte": 3021,
+   "categoria": "istari",
+   "gruppi": [
+    "compagnia",
+    "consiglio"
+   ],
+   "descrizione": "La barra parte dal limite sinistro della timeline (2400 T.E.): è nato prima. Un Maia, arriva nella Terra di Mezzo nel 1000. Cade a Moria il 15 gennaio 3019 e torna come Gandalf il Bianco. Parte nel 3021."
+  },
+  {
+   "id": "saruman",
+   "nome": "Saruman",
+   "nascita": 2400,
+   "morte": 3019,
+   "categoria": "istari",
+   "gruppi": [
+    "consiglio"
+   ],
+   "descrizione": "La barra parte dal limite sinistro della timeline (2400 T.E.): è nato prima. Si installa a Isengard nel 2759. Cade in trappola nel palantír verso il 3000. Muore il 3 novembre 3019, alla fine della Guerra dell'Anello."
+  },
+  {
+   "id": "sauron",
+   "nome": "Sauron",
+   "nascita": 2400,
+   "morte": 3019,
+   "categoria": "oscuro",
+   "gruppi": [],
+   "descrizione": "La barra parte dal limite sinistro della timeline (2400 T.E.): è nato prima. Si nasconde a Dol Guldur dal 2460 (il Negromante) e si rivela nel 2951. Cade il 25 marzo 3019 con la distruzione dell'Anello."
+  },
+  {
+   "id": "smaug",
+   "nome": "Smaug",
+   "nascita": 2770,
+   "morte": 2941,
+   "categoria": "oscuro",
+   "gruppi": [],
+   "descrizione": "Anno di nascita non indicato dalla fonte (presumibilmente nel terzo millennio della Terza Era): la barra parte dal 2770, quando attacca Erebor e distrugge Dale. Ucciso da Bard nel 2941."
+  },
+  {
+   "id": "ecthelion",
+   "nome": "Ecthelion II",
+   "nascita": 2886,
+   "morte": 2984,
+   "categoria": "gondor",
+   "gruppi": [
+    "gondorg"
+   ],
+   "descrizione": "Nato nel 2886, venticinquesimo Sovrintendente di Gondor. Muore nel 2984."
+  },
+  {
+   "id": "denethor",
+   "nome": "Denethor II",
+   "nascita": 2930,
+   "morte": 3019,
+   "categoria": "gondor",
+   "gruppi": [
+    "gondorg"
+   ],
+   "descrizione": "Nato nel 2930, Sovrintendente dal 2984. Si brucia su una pira il 15 marzo 3019, durante l'assedio di Minas Tirith."
+  },
+  {
+   "id": "boromir",
+   "nome": "Boromir",
+   "nascita": 2978,
+   "morte": 3019,
+   "categoria": "gondor",
+   "gruppi": [
+    "compagnia",
+    "gondorg"
+   ],
+   "descrizione": "Nato nel 2978. Nella Compagnia; muore il 26 febbraio 3019 difendendo Merry e Pipino."
+  },
+  {
+   "id": "faramir",
+   "nome": "Faramir",
+   "nascita": 2983,
+   "morte": null,
+   "categoria": "gondor",
+   "gruppi": [
+    "gondorg"
+   ],
+   "descrizione": "Nato nel 2983, fratello minore di Boromir. Sopravvive alla guerra; la barra resta aperta."
+  },
+  {
+   "id": "theoden",
+   "nome": "Théoden",
+   "nascita": 2948,
+   "morte": 3019,
+   "categoria": "rohan",
+   "gruppi": [
+    "rohang"
+   ],
+   "descrizione": "Nato nel 2948, re di Rohan dal 2980. Cade il 15 marzo 3019 ai Campi del Pelennor."
+  },
+  {
+   "id": "theodred",
+   "nome": "Théodred",
+   "nascita": 2978,
+   "morte": 3019,
+   "categoria": "rohan",
+   "gruppi": [
+    "rohang"
+   ],
+   "descrizione": "Nato nel 2978, figlio unico di Théoden. Cade il 25 febbraio 3019 al primo scontro dei Guadi dell'Isen."
+  },
+  {
+   "id": "eomer",
+   "nome": "Éomer",
+   "nascita": 2991,
+   "morte": null,
+   "categoria": "rohan",
+   "gruppi": [
+    "rohang"
+   ],
+   "descrizione": "Nato nel 2991, nipote di Théoden e poi re di Rohan. La barra resta aperta."
+  },
+  {
+   "id": "eowyn",
+   "nome": "Éowyn",
+   "nascita": 2995,
+   "morte": null,
+   "categoria": "rohan",
+   "gruppi": [
+    "rohang"
+   ],
+   "descrizione": "Nata nel 2995, sorella di Éomer. Uccide il Re Stregone ai Campi del Pelennor. La barra resta aperta."
+  },
+  {
+   "id": "arathorn",
+   "nome": "Arathorn II",
+   "nascita": 2873,
+   "morte": 2933,
+   "categoria": "nord",
+   "gruppi": [
+    "duned"
+   ],
+   "descrizione": "Nato nel 2873, quindicesimo Capo dei Dúnedain. Padre di Aragorn; ucciso dagli Orchi nel 2933."
+  },
+  {
+   "id": "gilraen",
+   "nome": "Gilraen",
+   "nascita": 2907,
+   "morte": 3007,
+   "categoria": "nord",
+   "gruppi": [
+    "duned"
+   ],
+   "descrizione": "Nata nel 2907, madre di Aragorn. Muore nel 3007."
+  },
+  {
+   "id": "aragorn",
+   "nome": "Aragorn",
+   "nascita": 2931,
+   "morte": null,
+   "categoria": "nord",
+   "gruppi": [
+    "compagnia",
+    "duned"
+   ],
+   "descrizione": "Nato il 1° marzo 2931. Ramingo, poi re di Gondor e Arnor dal 3019. La barra resta aperta: muore nella Quarta Era, oltre la timeline."
+  }
+ ],
+ "fili": [
+  {
+   "id": "anello",
+   "nome": "I portatori dell'Anello",
+   "colore": "#b8860b",
+   "membri": [
+    "gollum",
+    "bilbo",
+    "frodo",
+    "sam"
+   ],
+   "ordine": "elenco"
+  },
+  {
+   "id": "sovr",
+   "nome": "La stirpe dei Sovrintendenti",
+   "colore": "#3a82c4",
+   "membri": [
+    "ecthelion",
+    "denethor",
+    "boromir",
+    "faramir"
+   ],
+   "ordine": "elenco"
+  }
+ ],
+ "eventi": [
+  {
+   "id": "e1",
+   "nome": "Sauron a Dol Guldur (il Negromante)",
+   "da": 2460,
+   "a": 2941,
+   "colore": "#5a3a3a"
+  },
+  {
+   "id": "e2",
+   "nome": "Sméagol trova l'Anello",
+   "da": 2463,
+   "a": 2463,
+   "colore": "#7a6a58"
+  },
+  {
+   "id": "e3",
+   "nome": "Smaug a Erebor",
+   "da": 2770,
+   "a": 2941,
+   "colore": "#9b4a34"
+  },
+  {
+   "id": "e4",
+   "nome": "Cinque Eserciti (Lo Hobbit)",
+   "da": 2941,
+   "a": 2941,
+   "colore": "#6b4a3a"
+  },
+  {
+   "id": "e5",
+   "nome": "Sauron si rivela",
+   "da": 2951,
+   "a": 2951,
+   "colore": "#5a3a3a"
+  },
+  {
+   "id": "e6",
+   "nome": "Consiglio di Elrond",
+   "da": 3018,
+   "a": 3018,
+   "colore": "#7a6a58"
+  },
+  {
+   "id": "e7",
+   "nome": "Guerra dell'Anello",
+   "da": 3018,
+   "a": 3019,
+   "colore": "#9b4a34"
+  },
+  {
+   "id": "e8",
+   "nome": "Fine della Terza Era",
+   "da": 3021,
+   "a": 3021,
+   "colore": "#7a6a58"
+  }
+ ]
+}

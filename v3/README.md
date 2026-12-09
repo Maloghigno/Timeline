@@ -1,4 +1,4 @@
-# Timeline v3 (in lavorazione)
+# Timeline v3: crea la tua timeline
 
 La v2 che parte vuota: inserisci tu personaggi, gruppi, categorie, fili ed eventi, con anni tuoi (interi, anche negativi), per esempio per la cronologia di un libro fantasy.
 
@@ -8,7 +8,7 @@ La v2 che parte vuota: inserisci tu personaggi, gruppi, categorie, fili ed event
 - **Dati solo nel browser** (localStorage): per salvarli o spostarli usa **Esporta JSON** e **Importa JSON**.
 - Il pulsante **Esempio** carica un piccolo regno inventato.
 
-## Demo: Westeros 🐉
+## Esempio: Westeros 🐉
 
 Il pulsante **Demo Westeros** (o il link [`v3/?demo=westeros`](https://maloghigno.github.io/Timeline/v3/?demo=westeros)) carica la cronologia delle *Cronache del ghiaccio e del fuoco* di George R. R. Martin.
 
@@ -22,6 +22,17 @@ Il pulsante **Demo Westeros** (o il link [`v3/?demo=westeros`](https://maloghign
 - Il pulsante legge il file via web: aprendo la pagina direttamente dal computer (`file://`) il browser lo blocca, e in quel caso si usa **Importa JSON**.
 
 ![Demo Westeros](demo/westeros.png)
+
+## Esempio: il Signore degli Anelli 💍
+
+Il pulsante **Demo Signore degli Anelli** (o il link [`v3/?demo=lotr`](https://maloghigno.github.io/Timeline/v3/?demo=lotr)) carica la Terza Era di J. R. R. Tolkien.
+
+- Gli anni vanno dal 2400 al 3021 T.E. (Terza Era), dalla nascita di Gollum alla partenza dei Portatori dell'Anello.
+- Ci sono 32 personaggi, colorati per popolo (Hobbit, Nani, Elfi, Maiar e Istari, Uomini di Gondor, Rohirrim, Dúnedain del Nord, l'Oscuro e i suoi servi), 6 gruppi (la Compagnia dell'Anello, Thorin e Compagnia, il Bianco Consiglio…) e 8 eventi.
+- Il filo **I portatori dell'Anello** va da Gollum a Sam (`"ordine": "elenco"`); il filo **La stirpe dei Sovrintendenti** da Ecthelion II a Faramir.
+- **Immortali:** la barra di Elfi e Maiar parte dal bordo sinistro (2400), perché sono nati prima; la scheda lo dice. Chi vive oltre il 3021 ha la barra aperta.
+- Le date vengono da [Tolkien Gateway](https://tolkiengateway.net) e dalle Appendici del libro. Scelte, fonti e personaggi esclusi sono in [`../appunti/signore-degli-anelli.md`](../appunti/signore-degli-anelli.md).
+- File: [`demo/lotr.json`](demo/lotr.json).
 
 ## Formato del file JSON
 
