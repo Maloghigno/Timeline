@@ -45,7 +45,7 @@
   },
   {
    "id": "numenor",
-   "nome": "Númenóreani (Ultima Alleanza)",
+   "nome": "Númenóreani",
    "colore": "#8e6aa8"
   },
   {
@@ -237,15 +237,6 @@
     "consiglio"
    ],
    "descrizione": "Elfo Sinda, nato molto prima della Terza Era. Signore di Lórien con Galadriel; resta nella Terra di Mezzo dopo il 3021."
-  },
-  {
-   "id": "thranduil",
-   "nome": "Thranduil",
-   "nascita": -322,
-   "morte": null,
-   "categoria": "elfi",
-   "gruppi": [],
-   "descrizione": "Nato prima dell'anno 507 della Prima Era, o agli inizi della Seconda. Re degli Elfi del Reame Boscoso."
   },
   {
    "id": "legolas",
@@ -744,18 +735,6 @@
    "ordine": "elenco"
   },
   {
-   "id": "isildur",
-   "nome": "Da Isildur ad Aragorn (selezione)",
-   "colore": "#5f6f52",
-   "membri": [
-    "isildur",
-    "arador",
-    "arathorn",
-    "aragorn"
-   ],
-   "ordine": "elenco"
-  },
-  {
    "id": "marca",
    "nome": "I re della Marca (selezione)",
    "colore": "#b8862b",
@@ -763,16 +742,6 @@
     "thengel",
     "theoden",
     "eomer"
-   ],
-   "ordine": "elenco"
-  },
-  {
-   "id": "smaug",
-   "nome": "La morte di Smaug",
-   "colore": "#9b4a34",
-   "membri": [
-    "smaug",
-    "bard"
    ],
    "ordine": "elenco"
   }
@@ -863,5 +832,5 @@
    "colore": "#9b4a34"
   }
  ],
- "nota": "Anno 0 = fine della Seconda Era (Isildur taglia l'Anello a Sauron); gli anni della Seconda Era sono negativi. Le barre di Elfi e Maiar partono dal margine sinistro: sono nati prima. Dove la nascita non è nota si usa il limite indicato dalle fonti (per esempio «prima del 2790»); il Re stregone compare dal 1300, anno della fondazione di Angmar; per gli orchi e per Bard è una stima: vita media supposta di 100 anni per gli orchi (mai meno di 40) e 75 per gli Uomini; si suppone inoltre che Bard avesse 30 anni quando uccise Smaug. Una barra senza fine segna chi salpa per l'Ovest o muore dopo il 3021. Fonti: Appendici del Signore degli Anelli, Tolkien Gateway."
+ "nota": "Anno 0 = fine della Seconda Era (Isildur taglia l'Anello a Sauron); gli anni della Seconda Era sono negativi. Le barre degli Elfi e di Sauron partono dal margine sinistro: sono nati prima; gli Istari compaiono dal loro arrivo, verso il 1000. Dove la nascita non è nota si usa il limite indicato dalle fonti (per esempio «prima del 2790»); il Re stregone compare dal 1300, anno della fondazione di Angmar. Per gli orchi la nascita è una stima, con una vita supposta di 100 anni (mai meno di 40); per Bard si suppone che avesse 30 anni quando uccise Smaug. Una barra senza fine segna chi salpa per l'Ovest o muore dopo il 3021. Fonti: Appendici del Signore degli Anelli, Tolkien Gateway."
 }

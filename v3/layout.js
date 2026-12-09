@@ -315,7 +315,7 @@
       var pi = 0;
       for (var z = 0; z < pendenti.length; z++) if (haVicini(pendenti[z])) { pi = z; break; }
       var p = pendenti.splice(pi, 1)[0];
-      var target = 0, ys = [];
+      var target = soli.length < P.length ? Hr : 0, ys = [];   // senza vicini gia' posati: subito sotto i blocchi, non in cima
       (sec[p.id] || []).forEach(function (n) { var q = perNome[n]; if (q && q.y != null) ys.push(q.y / ROW); });
       if (ys.length) target = ys.reduce(function (u, v) { return u + v; }, 0) / ys.length;
       var best = Infinity, br = 0;
