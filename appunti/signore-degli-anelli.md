@@ -10,9 +10,10 @@ Dati per la demo [`v3/demo/lotr.json`](../v3/demo/lotr.json). Stesso metodo di [
 - **Immortali** (Elfi, Maiar): la barra parte dal limite sinistro (−322) se la nascita è anteriore o non datata. Eccezioni con anno documentato: Arwen (241), Elladan ed Elrohir (130), Gandalf, Saruman e Radagast (verso il 1000, arrivo degli Istari, Appendice B).
 - **Chi salpa nel 3021** (Frodo, Bilbo, Gandalf, Elrond, Galadriel): **non muore**, la barra è aperta (correzione del 9/12: prima finiva al 3021 e sembrava una morte).
 - **Chi vive oltre il 3021:** barra aperta; la scheda dice che la fine è nella Quarta Era (Q.E.).
-- **Anno non dato:** la barra parte dal primo anno documentato (stessa regola di Westeros) e la nota a piè di pagina della timeline lo spiega (non le schede dei personaggi). Casi: Smaug (2000, «presumibilmente nel terzo millennio della Terza Era»), Azog (2790), Bolg (2799), Bard (2941), Re stregone (1300, fondazione di Angmar), Dori, Nori, Ori, Bifur, Bofur, Bombur (2763, primo anno possibile dell'intervallo 2763–c. 2814). Gli orchi del 3019 (Grishnákh, Uglúk, Shagrat, Gorbag) hanno la sola morte nota: barra puntiforme nel 3019.
+- **Nascite stimate (ipotesi di Federico, 9/12/2026):** dove la nascita non è nota e la barra sarebbe troppo corta, si sottrae alla morte una **vita media supposta per razza**: Orchi 100 anni, Uomini 75. Se la fonte dà un limite («prima del…») vale il più basso dei due. Sono **stime, non dati delle fonti**: Azog 2699 (limite: prima del 2790), Bolg 2799 (limite: prima del 2799, la stima darebbe 2841), Grishnákh, Uglúk, Shagrat e Gorbag 2919, Bard 2902 (a 39 anni nel 2941). Il Re stregone resta al 1300 (fondazione di Angmar): la sua nascita («prima della S.E. 2251», anno −1190) allargherebbe la scala di 900 anni.
+- **Anno non dato:** la barra parte dal primo anno documentato (stessa regola di Westeros) e la nota a piè di pagina della timeline lo spiega (non le schede dei personaggi). Casi: Smaug (2000, «presumibilmente nel terzo millennio della Terza Era»), Re stregone (1300, fondazione di Angmar), Dori, Nori, Ori, Bifur, Bofur, Bombur (2763, primo anno possibile dell'intervallo 2763–c. 2814). Gli orchi del 3019 hanno la sola morte nota: vedi sopra, nascita stimata.
 - **Óin:** la fonte dice «forse nel 2994 o dopo»; l'anno 2994 è **dedotto** dal Libro di Mazarbul e dalla tomba di Balin a Moria. Per Balin e Ori il 2994 è nelle fonti. Dori, Nori, Bifur, Bofur e Bombur non compaiono nella spedizione di Moria: nessuna deduzione possibile, barra aperta.
-- **Fasce per livello:** campo facoltativo `livello` sulla categoria (più basso = più in alto): Elfi e Maiar 0, l'Oscuro 1, Uomini (Númenóreani, Gondor, Rohan, Dúnedain, Dale) 2, Nani 3, Hobbit 4. Gli Uomini stanno subito sotto l'Oscuro perché Bard e Smaug (filo «La morte di Smaug») siano in fasce vicine; i Nani stanno accanto agli Hobbit.
+- **Fasce per livello:** campo facoltativo `livello` sulla categoria (più basso = più in alto): Elfi e Maiar 10, l'Oscuro 20, Uomini (Númenóreani, Gondor, Rohan, Dúnedain, Dale) 30, Nani 40, Hobbit 50. Il livello si può dare anche al singolo personaggio e scavalca quello della categoria: Gandalf è a 30 (al centro, con Aragorn e Boromir) e Legolas a 40 (accanto a Gimli e agli Hobbit), così la Compagnia sta insieme. Gli Uomini stanno subito sotto l'Oscuro perché Bard e Smaug (filo «La morte di Smaug») siano in fasce vicine; i Nani stanno accanto agli Hobbit.
 - Nomi italiani: da controllare sulle edizioni (Samvise, Peregrino Tuc, Thorin Scudodiquercia, Dáin Piediferro, Meriadoc Brandibuck, Re stregone di Angmar, Bard l'Arciere).
 
 ## Fonti
@@ -33,41 +34,41 @@ Ordine per fascia e nascita. «aperta» = nessun anno di fine (vivo o partito ne
 | Elrond | Elfi | -322 | aperta |
 | Galadriel | Elfi | -322 | aperta |
 | Gil-galad | Elfi | -322 | 0 |
-| Legolas | Elfi | -322 | aperta |
 | Thranduil | Elfi | -322 | aperta |
 | Elladan | Elfi | 130 | aperta |
 | Elrohir | Elfi | 130 | aperta |
 | Arwen | Elfi | 241 | aperta |
-| Gandalf | Maiar e Istari | 1000 | aperta |
 | Radagast il Bruno | Maiar e Istari | 1000 | aperta |
 | Saruman | Maiar e Istari | 1000 | 3019 |
 | Sauron | L'Oscuro e i suoi servi | -322 | 3019 |
 | Re stregone di Angmar | L'Oscuro e i suoi servi | 1300 | 3019 |
 | Smaug | L'Oscuro e i suoi servi | 2000 | 2941 |
-| Azog | L'Oscuro e i suoi servi | 2790 | 2799 |
+| Azog | L'Oscuro e i suoi servi | 2699 | 2799 |
 | Bolg | L'Oscuro e i suoi servi | 2799 | 2941 |
-| Gorbag | L'Oscuro e i suoi servi | 3019 | 3019 |
-| Grishnákh | L'Oscuro e i suoi servi | 3019 | 3019 |
-| Shagrat | L'Oscuro e i suoi servi | 3019 | 3019 |
-| Uglúk | L'Oscuro e i suoi servi | 3019 | 3019 |
+| Gorbag | L'Oscuro e i suoi servi | 2919 | 3019 |
+| Grishnákh | L'Oscuro e i suoi servi | 2919 | 3019 |
+| Shagrat | L'Oscuro e i suoi servi | 2919 | 3019 |
+| Uglúk | L'Oscuro e i suoi servi | 2919 | 3019 |
 | Elendil | Númenóreani (Ultima Alleanza) | -322 | 0 |
 | Isildur | Númenóreani (Ultima Alleanza) | -232 | 2 |
 | Anárion | Númenóreani (Ultima Alleanza) | -222 | -1 |
+| Gandalf | Maiar e Istari | 1000 | aperta |
 | Eärnur | Uomini di Gondor | 1928 | 2050 |
 | Arador | Dúnedain del Nord | 2820 | 2930 |
 | Arathorn II | Dúnedain del Nord | 2873 | 2933 |
 | Ecthelion II | Uomini di Gondor | 2886 | 2984 |
+| Bard l'Arciere | Uomini di Dale | 2902 | 2977 |
 | Thengel | Rohirrim | 2905 | 2980 |
 | Gilraen | Dúnedain del Nord | 2907 | 3007 |
 | Denethor II | Uomini di Gondor | 2930 | 3019 |
 | Aragorn | Dúnedain del Nord | 2931 | aperta |
-| Bard l'Arciere | Uomini di Dale | 2941 | 2977 |
 | Théoden | Rohirrim | 2948 | 3019 |
 | Boromir | Uomini di Gondor | 2978 | 3019 |
 | Théodred | Rohirrim | 2978 | 3019 |
 | Faramir | Uomini di Gondor | 2983 | aperta |
 | Éomer | Rohirrim | 2991 | aperta |
 | Éowyn | Rohirrim | 2995 | aperta |
+| Legolas | Elfi | -322 | aperta |
 | Thrór | Nani | 2542 | 2790 |
 | Thráin II | Nani | 2644 | 2850 |
 | Thorin Scudodiquercia | Nani | 2746 | 2941 |
@@ -107,11 +108,10 @@ La Compagnia dell'Anello · L'Ultima Alleanza · La spedizione a Erebor · Il Bi
 ## Fili
 
 1. **I portatori dell'Anello** («elenco»): Gollum → Bilbo → Frodo → Sam.
-2. **La stirpe dei Sovrintendenti** («elenco»): Ecthelion II → Denethor II → Boromir → Faramir.
-3. **La stirpe di Durin** («elenco»): Thrór → Thráin II → Thorin → Dáin.
-4. **Da Isildur ad Aragorn (selezione)** («elenco»): Isildur → Arador → Arathorn II → Aragorn. Le date di Arador (2820–2930), Arathorn II e Aragorn tornano con le tabelle dei Dúnedain; tra Isildur e Arador mancano più di trenta generazioni, quindi il filo è dichiarato «selezione».
-5. **I re della Marca (selezione)** («elenco»): Thengel → Théoden → Éomer.
-6. **La morte di Smaug** («elenco»): Smaug → Bard.
+2. **La stirpe di Durin** («elenco»): Thrór → Thráin II → Thorin → Dáin.
+3. **Da Isildur ad Aragorn (selezione)** («elenco»): Isildur → Arador → Arathorn II → Aragorn. Le date di Arador (2820–2930), Arathorn II e Aragorn tornano con le tabelle dei Dúnedain; tra Isildur e Arador mancano più di trenta generazioni, quindi il filo è dichiarato «selezione».
+4. **I re della Marca (selezione)** («elenco»): Thengel → Théoden → Éomer.
+5. **La morte di Smaug** («elenco»): Smaug → Bard.
 
 ## Eventi
 

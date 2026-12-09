@@ -342,8 +342,8 @@
   // stessa scala del tempo. Chi non ha categoria o livello va nell'ultima fascia. Senza livelli: layout normale.
   function calcola(personaggi, gruppi, opz) {
     opz = opz || {};
-    var liv = opz.livelli, ROW = opz.riga || 21, vals = [], lv = function (p) { var l = liv && liv[p.cat]; return typeof l === 'number' ? l : 1e9; };
-    if (liv) personaggi.forEach(function (p) { var k = lv(p); if (vals.indexOf(k) < 0) vals.push(k); });
+    var liv = opz.livelli, ROW = opz.riga || 21, vals = [], lv = function (p) { var l = typeof p.livello === 'number' ? p.livello : liv && liv[p.cat]; return typeof l === 'number' ? l : 1e9; };
+    if (liv || personaggi.some(function (p) { return typeof p.livello === 'number'; })) personaggi.forEach(function (p) { var k = lv(p); if (vals.indexOf(k) < 0) vals.push(k); });
     if (vals.length < 2) return calcolaBase(personaggi, gruppi, opz);
     vals.sort(function (a, b) { return a - b; });
     var sonda = calcolaBase(personaggi, gruppi, Object.assign({}, opz, { iterazioni: 1 }));

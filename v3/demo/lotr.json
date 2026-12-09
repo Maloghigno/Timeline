@@ -7,61 +7,61 @@
    "id": "hobbit",
    "nome": "Hobbit",
    "colore": "#6a8f3d",
-   "livello": 4
+   "livello": 50
   },
   {
    "id": "nani",
    "nome": "Nani",
    "colore": "#8a5a2e",
-   "livello": 3
+   "livello": 40
   },
   {
    "id": "elfi",
    "nome": "Elfi",
    "colore": "#3f8f9a",
-   "livello": 0
+   "livello": 10
   },
   {
    "id": "istari",
    "nome": "Maiar e Istari",
    "colore": "#7e7ab0",
-   "livello": 0
+   "livello": 10
   },
   {
    "id": "oscuro",
    "nome": "L'Oscuro e i suoi servi",
    "colore": "#2a1a1a",
-   "livello": 1
+   "livello": 20
   },
   {
    "id": "gondor",
    "nome": "Uomini di Gondor",
    "colore": "#4a6fa5",
-   "livello": 2
+   "livello": 30
   },
   {
    "id": "rohan",
    "nome": "Rohirrim",
    "colore": "#b8862b",
-   "livello": 2
+   "livello": 30
   },
   {
    "id": "nord",
    "nome": "Dúnedain del Nord",
    "colore": "#5f6f52",
-   "livello": 2
+   "livello": 30
   },
   {
    "id": "numenor",
    "nome": "Númenóreani (Ultima Alleanza)",
    "colore": "#8e6aa8",
-   "livello": 2
+   "livello": 30
   },
   {
    "id": "dale",
    "nome": "Uomini di Dale",
    "colore": "#5a8aa0",
-   "livello": 2
+   "livello": 30
   }
  ],
  "gruppi": [
@@ -270,7 +270,8 @@
    "gruppi": [
     "compagnia"
    ],
-   "descrizione": "Figlio di Thranduil, nato in un'epoca imprecisata. Nella Compagnia dell'Anello. Salpa per l'Ovest nella Quarta Era, nell'anno 120."
+   "descrizione": "Figlio di Thranduil, nato in un'epoca imprecisata. Nella Compagnia dell'Anello. Salpa per l'Ovest nella Quarta Era, nell'anno 120.",
+   "livello": 40
   },
   {
    "id": "arwen",
@@ -291,7 +292,8 @@
     "compagnia",
     "consiglio"
    ],
-   "descrizione": "Un Maia, uno degli Istari giunti nella Terra di Mezzo verso il 1000. Dopo la lotta con il Balrog a Moria (15 gennaio 3019) torna come Gandalf il Bianco. Il 29 settembre 3021 salpa per l'Ovest."
+   "descrizione": "Un Maia, uno degli Istari giunti nella Terra di Mezzo verso il 1000. Dopo la lotta con il Balrog a Moria (15 gennaio 3019) torna come Gandalf il Bianco. Il 29 settembre 3021 salpa per l'Ovest.",
+   "livello": 30
   },
   {
    "id": "saruman",
@@ -633,16 +635,16 @@
    "morte": 3019,
    "categoria": "oscuro",
    "gruppi": [],
-   "descrizione": "Uomo di Númenor, poi capo dei Nazgûl. Fonda Angmar nel 1300 e dal 2002 regna a Minas Morgul. Cade il 15 marzo 3019 ai Campi del Pelennor."
+   "descrizione": "Uomo di Númenor, poi capo dei Nazgûl. Nelle cronache compare con la fondazione di Angmar, nel 1300, e dal 2002 regna a Minas Morgul. Cade il 15 marzo 3019 ai Campi del Pelennor."
   },
   {
    "id": "azog",
    "nome": "Azog",
-   "nascita": 2790,
+   "nascita": 2699,
    "morte": 2799,
    "categoria": "oscuro",
    "gruppi": [],
-   "descrizione": "Capo degli orchi. Uccide Thrór nel 2790 e muore nel 2799 ad Azanulbizar."
+   "descrizione": "Capo degli orchi. Nato intorno al 2699 (stima). Uccide Thrór nel 2790 e muore nel 2799 ad Azanulbizar."
   },
   {
    "id": "bolg",
@@ -651,52 +653,52 @@
    "morte": 2941,
    "categoria": "oscuro",
    "gruppi": [],
-   "descrizione": "Figlio di Azog. Muore nel 2941 nella Battaglia dei Cinque Eserciti."
+   "descrizione": "Figlio di Azog, nato prima del 2799. Muore nel 2941 nella Battaglia dei Cinque Eserciti."
   },
   {
    "id": "grishnakh",
    "nome": "Grishnákh",
-   "nascita": 3019,
+   "nascita": 2919,
    "morte": 3019,
    "categoria": "oscuro",
    "gruppi": [],
-   "descrizione": "Muore il 29 febbraio 3019 ai margini di Fangorn."
+   "descrizione": "Nato intorno al 2919 (stima). Muore il 29 febbraio 3019 ai margini di Fangorn."
   },
   {
    "id": "ugluk",
    "nome": "Uglúk",
-   "nascita": 3019,
+   "nascita": 2919,
    "morte": 3019,
    "categoria": "oscuro",
    "gruppi": [],
-   "descrizione": "Capo degli Uruk-hai di Isengard. Muore il 29 febbraio 3019 ai margini di Fangorn."
+   "descrizione": "Capo degli Uruk-hai di Isengard. Nato intorno al 2919 (stima). Muore il 29 febbraio 3019 ai margini di Fangorn."
   },
   {
    "id": "shagrat",
    "nome": "Shagrat",
-   "nascita": 3019,
+   "nascita": 2919,
    "morte": 3019,
    "categoria": "oscuro",
    "gruppi": [],
-   "descrizione": "Capitano di Cirith Ungol. Muore il 17 marzo 3019 a Barad-dûr."
+   "descrizione": "Capitano di Cirith Ungol. Nato intorno al 2919 (stima). Muore il 17 marzo 3019 a Barad-dûr."
   },
   {
    "id": "gorbag",
    "nome": "Gorbag",
-   "nascita": 3019,
+   "nascita": 2919,
    "morte": 3019,
    "categoria": "oscuro",
    "gruppi": [],
-   "descrizione": "Orco di Minas Morgul. Muore il 14 marzo 3019 a Cirith Ungol."
+   "descrizione": "Orco di Minas Morgul. Nato intorno al 2919 (stima). Muore il 14 marzo 3019 a Cirith Ungol."
   },
   {
    "id": "bard",
    "nome": "Bard l'Arciere",
-   "nascita": 2941,
+   "nascita": 2902,
    "morte": 2977,
    "categoria": "dale",
    "gruppi": [],
-   "descrizione": "Arciere di Pontelagolungo. Uccide Smaug nel 2941 e rifonda Dale. Muore nel 2977."
+   "descrizione": "Arciere di Pontelagolungo, nato intorno al 2902 (stima). Uccide Smaug nel 2941 e rifonda Dale. Muore nel 2977."
   },
   {
    "id": "elladan",
@@ -767,18 +769,6 @@
     "bilbo",
     "frodo",
     "sam"
-   ],
-   "ordine": "elenco"
-  },
-  {
-   "id": "sovr",
-   "nome": "La stirpe dei Sovrintendenti",
-   "colore": "#3a82c4",
-   "membri": [
-    "ecthelion",
-    "denethor",
-    "boromir",
-    "faramir"
    ],
    "ordine": "elenco"
   },
@@ -914,5 +904,5 @@
    "colore": "#9b4a34"
   }
  ],
- "nota": "Anno 0 = fine della Seconda Era (Isildur taglia l'Anello a Sauron); gli anni della Seconda Era sono negativi. Le barre di Elfi e Maiar partono dal margine sinistro: sono nati prima. Se la nascita non è nota, la barra parte dal primo anno documentato o dal limite indicato dalle fonti. Una barra senza fine segna chi salpa per l'Ovest o muore dopo il 3021. Fonti: Appendici del Signore degli Anelli, Tolkien Gateway."
+ "nota": "Anno 0 = fine della Seconda Era (Isildur taglia l'Anello a Sauron); gli anni della Seconda Era sono negativi. Le barre di Elfi e Maiar partono dal margine sinistro: sono nati prima. Dove la nascita non è nota si usa il limite indicato dalle fonti (per esempio «prima del 2790»); il Re stregone compare dal 1300, anno della fondazione di Angmar; per gli orchi e per Bard è una stima, con una vita media supposta di 100 anni per gli orchi e 75 per gli Uomini. Una barra senza fine segna chi salpa per l'Ovest o muore dopo il 3021. Fonti: Appendici del Signore degli Anelli, Tolkien Gateway."
 }

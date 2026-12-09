@@ -188,7 +188,7 @@
     out.titolo = testo(o.titolo, 80); out.suffisso = testo(o.suffisso, 14); out.nota = testo(o.nota, 700);
     var nuovoId = function (pref, id) { id = testo(id, 40); var v = visti[pref] = visti[pref] || {}; if (!id || v[id]) id = uid(pref); v[id] = 1; return id; };   // id unici per tipo: un gruppo e un personaggio possono avere lo stesso id
     arr('categorie').forEach(function (c) { var rc = { id: nuovoId('c', c && c.id), nome: testo(c && c.nome, 60) || 'Categoria', colore: colore(c && c.colore, PAL_CAT[0]) };
-      if (c && Number.isInteger(c.livello) && Math.abs(c.livello) <= 99) rc.livello = c.livello;   // facoltativo: fascia verticale (piu' basso = piu' in alto)
+      if (c && Number.isInteger(c.livello) && Math.abs(c.livello) <= 999) rc.livello = c.livello;   // facoltativo: fascia verticale (piu' basso = piu' in alto)
       out.categorie.push(rc); });
     arr('gruppi').forEach(function (g) { out.gruppi.push({ id: nuovoId('g', g && g.id), nome: testo(g && g.nome, 60) || 'Gruppo', colore: colore(g && g.colore, PALETTE[0]) }); });
     arr('personaggi').forEach(function (p, i) {
@@ -200,8 +200,10 @@
       if (m != null && !Number.isInteger(m)) throw new Error('«' + nome + '»: la morte deve essere un anno intero oppure vuota.');
       if (m != null && m < n) throw new Error('«' + nome + '»: muore (' + m + ') prima di nascere (' + n + ').');
       var gr = []; (Array.isArray(p.gruppi) ? p.gruppi : []).forEach(function (id) { if (perId(out.gruppi, id) && gr.indexOf(id) < 0) gr.push(id); });
-      out.personaggi.push({ id: nuovoId('p', p.id), nome: nome, nascita: n, morte: m, categoria: perId(out.categorie, p.categoria) ? p.categoria : null,
-                            gruppi: gr.slice(0, 2), descrizione: testo(p.descrizione, 800) });
+      var rp = { id: nuovoId('p', p.id), nome: nome, nascita: n, morte: m, categoria: perId(out.categorie, p.categoria) ? p.categoria : null,
+                            gruppi: gr.slice(0, 2), descrizione: testo(p.descrizione, 800) };
+      if (Number.isInteger(p.livello) && Math.abs(p.livello) <= 999) rp.livello = p.livello;   // facoltativo: scavalca il livello della categoria
+      out.personaggi.push(rp);
     });
     arr('fili').forEach(function (f) {
       var mem = []; (Array.isArray(f && f.membri) ? f.membri : []).forEach(function (id) { if (perId(out.personaggi, id) && mem.indexOf(id) < 0) mem.push(id); });
@@ -355,7 +357,7 @@
     var vicini = {};
     D.fili.forEach(function (f) { f.membri.forEach(function (id) { vicini[id] = (vicini[id] || []).concat(f.membri.filter(function (m) { return m !== id; })); }); });
     var estremi = []; D.eventi.forEach(function (e) { estremi.push(e.da, e.a); });
-    var persone = D.personaggi.map(function (p) { return { id: p.id, nome: p.nome, cat: p.categoria, nascita: p.nascita, morte: p.morte, gruppi: p.gruppi }; });
+    var persone = D.personaggi.map(function (p) { return { id: p.id, nome: p.nome, cat: p.categoria, nascita: p.nascita, morte: p.morte, gruppi: p.gruppi, livello: p.livello }; });
     var larghezza = Math.max(900, scroller.clientWidth - 2 * MARGINE - 60) * ui.zoom;
     var t = Date.now();
     var livelli = null;
