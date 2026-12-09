@@ -8,5 +8,6 @@
 - [ ] v2: foto nelle schedine (nella classica ci sono, nella v2 no).
 - [ ] v3: prova su telefono (sotto gli 800 px il pannello diventa un cassetto sovrapposto, non verificato).
 - [ ] v3, esempio Signore degli Anelli: generare la preview PNG (`v3/demo/lotr.png`) dopo la revisione.
-- [ ] v3, esempio Signore degli Anelli: eventuali aggiunte (Bianco Consiglio, Bard, Radagast) e i nomi italiani da controllare sulle edizioni.
+- [ ] v3, esempio Signore degli Anelli: l'evento del Bianco Consiglio (2463), le appartenenze al Consiglio di Radagast e Círdan, e i nomi italiani da controllare sulle edizioni.
+- [ ] v3: se le fasce per livello piacciono, un campo «livello» nel modulo delle categorie (oggi si imposta solo da JSON).
 - [ ] Decidere cosa fare di `asset/Atlante_dei_Personaggi.png` (19 MB, non più referenziato).

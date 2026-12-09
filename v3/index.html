@@ -187,7 +187,9 @@
     var out = vuoti(), visti = {};
     out.titolo = testo(o.titolo, 80); out.suffisso = testo(o.suffisso, 14);
     var nuovoId = function (pref, id) { id = testo(id, 40); if (!id || visti[id]) id = uid(pref); visti[id] = 1; return id; };
-    arr('categorie').forEach(function (c) { out.categorie.push({ id: nuovoId('c', c && c.id), nome: testo(c && c.nome, 60) || 'Categoria', colore: colore(c && c.colore, PAL_CAT[0]) }); });
+    arr('categorie').forEach(function (c) { var rc = { id: nuovoId('c', c && c.id), nome: testo(c && c.nome, 60) || 'Categoria', colore: colore(c && c.colore, PAL_CAT[0]) };
+      if (c && Number.isInteger(c.livello) && Math.abs(c.livello) <= 99) rc.livello = c.livello;   // facoltativo: fascia verticale (piu' basso = piu' in alto)
+      out.categorie.push(rc); });
     arr('gruppi').forEach(function (g) { out.gruppi.push({ id: nuovoId('g', g && g.id), nome: testo(g && g.nome, 60) || 'Gruppo', colore: colore(g && g.colore, PALETTE[0]) }); });
     arr('personaggi').forEach(function (p, i) {
       p = p || {};
@@ -356,7 +358,9 @@
     var persone = D.personaggi.map(function (p) { return { id: p.id, nome: p.nome, cat: p.categoria, nascita: p.nascita, morte: p.morte, gruppi: p.gruppi }; });
     var larghezza = Math.max(900, scroller.clientWidth - 2 * MARGINE - 60) * ui.zoom;
     var t = Date.now();
-    L = V3Layout.calcola(persone, D.gruppi, { larghezza: larghezza, estremi: estremi, vicini: vicini });
+    var livelli = null;
+    D.categorie.forEach(function (c) { if (Number.isInteger(c.livello)) { livelli = livelli || {}; livelli[c.id] = c.livello; } });
+    L = V3Layout.calcola(persone, D.gruppi, { larghezza: larghezza, estremi: estremi, vicini: vicini, livelli: livelli });
     var ms = Date.now() - t;
     costruisci();
     aggiornaStat(ms);
@@ -425,7 +429,7 @@
                    fill: b.colore, stroke: b.colore, 'stroke-width': ins * 2, 'stroke-linejoin': 'round' }, banda);
       var tt = el('text', { x: X2(c[0].x0) + 9, y: c[0].y + 14, class: 'titolo-g', fill: scuro(b.colore, .62), 'data-g': b.id }, gg);
       tt.textContent = b.nome;
-      els.g[b.id] = banda;
+      (els.g[b.id] = els.g[b.id] || []).push(banda);
     });
     if (!ui.gruppi) gGr.style.display = 'none';
 
@@ -495,7 +499,7 @@
       var nascosta = p.cat && ui.catNascoste[p.cat];
       els.p[i].forEach(function (e) { e.classList.toggle('off', !!nascosta); e.classList.toggle('dim', !nascosta && !!evid && !evid[i]); });
     });
-    for (var id in els.g) els.g[id].classList.toggle('dim', !!gruppiEvid && !gruppiEvid[id]);
+    for (var id in els.g) els.g[id].forEach(function (b) { b.classList.toggle('dim', !!gruppiEvid && !gruppiEvid[id]); });
   }
 
   // ---- schedina ----

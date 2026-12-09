@@ -41,7 +41,7 @@
     return max;
   }
 
-  function calcola(personaggi, gruppi, opz) {
+  function calcolaBase(personaggi, gruppi, opz) {
     opz = opz || {};
     var ROW = opz.riga || 21;        // altezza di una riga
     var GAP = 6;
@@ -63,6 +63,7 @@
     var marg = Math.max(1, Math.round(passo / 5));
     var T0 = Math.floor(minY / passo) * passo - marg;
     var T1 = Math.ceil(fine / passo) * passo + marg;
+    if (opz.finestra) { T0 = opz.finestra.T0; T1 = opz.finestra.T1; passo = opz.finestra.passo; } // fasce: stessa scala per tutte
     var S = opz.scala || (opz.larghezza || 1400) / (T1 - T0);   // pixel per anno
 
     // ---- persone: barre e etichette (la barra va dalla nascita alla morte) ----
@@ -333,6 +334,35 @@
     return { persone: persone, blocchi: blocchi, altezza: Hr * ROW + 8, righe: Hr,
              minimo: minimo, T0: T0, T1: T1, passo: passo, scala: S, riga: ROW,
              larghezza: largMax, costo: fin.costo };
+  }
+
+
+  // Fasce per livello (facoltativo): se le categorie hanno un livello (opz.livelli = {idCategoria: numero}),
+  // i personaggi si dispongono in fasce orizzontali, dal livello piu' basso (in alto) al piu' alto, con la
+  // stessa scala del tempo. Chi non ha categoria o livello va nell'ultima fascia. Senza livelli: layout normale.
+  function calcola(personaggi, gruppi, opz) {
+    opz = opz || {};
+    var liv = opz.livelli, ROW = opz.riga || 21, vals = [], lv = function (p) { var l = liv && liv[p.cat]; return typeof l === 'number' ? l : 1e9; };
+    if (liv) personaggi.forEach(function (p) { var k = lv(p); if (vals.indexOf(k) < 0) vals.push(k); });
+    if (vals.length < 2) return calcolaBase(personaggi, gruppi, opz);
+    vals.sort(function (a, b) { return a - b; });
+    var sonda = calcolaBase(personaggi, gruppi, Object.assign({}, opz, { iterazioni: 1 }));
+    var out = { persone: [], blocchi: [], altezza: 0, righe: 0, minimo: 0, T0: sonda.T0, T1: sonda.T1, passo: sonda.passo, scala: sonda.scala, riga: ROW, larghezza: 0, costo: 0 };
+    var rOff = 0;
+    vals.forEach(function (k) {
+      var sub = personaggi.filter(function (p) { return lv(p) === k; }), usati = {};
+      sub.forEach(function (p) { (p.gruppi || []).forEach(function (id) { usati[id] = 1; }); });
+      var r = calcolaBase(sub, gruppi.filter(function (g) { return usati[g.id]; }),
+                          Object.assign({}, opz, { finestra: { T0: sonda.T0, T1: sonda.T1, passo: sonda.passo }, scala: sonda.scala }));
+      var yOff = rOff * ROW;
+      r.persone.forEach(function (p) { p.y += yOff; out.persone.push(p); });
+      r.blocchi.forEach(function (b) { b.r0 += rOff; b.celle.forEach(function (c) { c.y += yOff; }); out.blocchi.push(b); });
+      out.altezza = yOff + r.altezza; out.minimo += r.minimo; out.costo += r.costo;
+      if (r.larghezza > out.larghezza) out.larghezza = r.larghezza;
+      rOff += r.righe + 1;
+    });
+    out.righe = rOff - 1;
+    return out;
   }
 
   var api = { calcola: calcola };
