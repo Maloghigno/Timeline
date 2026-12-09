@@ -387,7 +387,7 @@
     // righe delle etichette degli eventi (senza sovrapposizioni); l'asse cresce di conseguenza
     var rigaEv = {}, fineRiga = [];
     D.eventi.slice().sort(function (a, b) { return a.da - b.da; }).forEach(function (e) {
-      var x0 = X(e.da), x1 = Math.max(X(e.a), x0 + 3), fine = x0 + Math.max(e.nome.length * 5.6 + 10, x1 - x0);
+      var x0 = X(e.da), x1 = Math.max(X(e.a), x0 + 3), fine = e.a === e.da ? x0 + 9 + e.nome.length * 5.6 : x0 + Math.max(e.nome.length * 5.6 + 10, x1 - x0);
       var r = 0; while (fineRiga[r] != null && fineRiga[r] > x0 - 4) r++;
       fineRiga[r] = fine; rigaEv[e.id] = r;
     });
@@ -412,8 +412,13 @@
       el('line', { x1: x0, x2: x0, y1: 0, y2: H, stroke: e.colore, 'stroke-opacity': .3 }, gEv);
       el('line', { x1: x1, x2: x1, y1: 0, y2: H, stroke: e.colore, 'stroke-opacity': .3 }, gEv);
       var ly = 40 + rigaEv[e.id] * 13, tw = e.nome.length * 5.6 + 10;
-      el('rect', { x: x0, y: ly - 10, width: Math.max(tw, x1 - x0), height: 12, rx: 3, fill: e.colore, opacity: .9 }, aEv);
-      var t = el('text', { x: x0 + 5, y: ly, 'font-size': 9.5, 'font-weight': 700, fill: '#fff' }, aEv); t.textContent = e.nome;
+      if (e.a === e.da) {   // evento di un solo anno: un pallino sull'anno, il nome accanto
+        el('circle', { cx: x0, cy: ly - 4, r: 4.5, fill: e.colore, stroke: '#fff', 'stroke-width': 1.2 }, aEv);
+        var tp = el('text', { x: x0 + 8, y: ly, 'font-size': 9.5, 'font-weight': 700, fill: e.colore }, aEv); tp.textContent = e.nome;
+      } else {
+        el('rect', { x: x0, y: ly - 10, width: Math.max(tw, x1 - x0), height: 12, rx: 3, fill: e.colore, opacity: .9 }, aEv);
+        var t = el('text', { x: x0 + 5, y: ly, 'font-size': 9.5, 'font-weight': 700, fill: '#fff' }, aEv); t.textContent = e.nome;
+      }
     });
     if (!ui.eventi) { gEv.style.display = 'none'; aEv.style.display = 'none'; }
 
