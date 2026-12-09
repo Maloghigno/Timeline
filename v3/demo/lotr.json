@@ -270,8 +270,7 @@
    "gruppi": [
     "compagnia"
    ],
-   "descrizione": "Figlio di Thranduil, nato in un'epoca imprecisata. Nella Compagnia dell'Anello. Salpa per l'Ovest nella Quarta Era, nell'anno 120.",
-   "livello": 40
+   "descrizione": "Figlio di Thranduil, nato in un'epoca imprecisata. Nella Compagnia dell'Anello. Salpa per l'Ovest nella Quarta Era, nell'anno 120."
   },
   {
    "id": "arwen",
@@ -292,8 +291,7 @@
     "compagnia",
     "consiglio"
    ],
-   "descrizione": "Un Maia, uno degli Istari giunti nella Terra di Mezzo verso il 1000. Dopo la lotta con il Balrog a Moria (15 gennaio 3019) torna come Gandalf il Bianco. Il 29 settembre 3021 salpa per l'Ovest.",
-   "livello": 30
+   "descrizione": "Un Maia, uno degli Istari giunti nella Terra di Mezzo verso il 1000. Dopo la lotta con il Balrog a Moria (15 gennaio 3019) torna come Gandalf il Bianco. Il 29 settembre 3021 salpa per l'Ovest."
   },
   {
    "id": "saruman",
@@ -765,6 +763,7 @@
    "nome": "I portatori dell'Anello",
    "colore": "#b8860b",
    "membri": [
+    "isildur",
     "gollum",
     "bilbo",
     "frodo",
