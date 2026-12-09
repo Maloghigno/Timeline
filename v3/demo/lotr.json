@@ -36,7 +36,7 @@
   {
    "id": "rohan",
    "nome": "Rohirrim",
-   "colore": "#b8862b"
+   "colore": "#b5541c"
   },
   {
    "id": "nord",
@@ -733,7 +733,8 @@
     "thorin",
     "dain"
    ],
-   "ordine": "elenco"
+   "ordine": "elenco",
+   "spento": true
   },
   {
    "id": "isildur",
@@ -744,17 +745,6 @@
     "arador",
     "arathorn",
     "aragorn"
-   ],
-   "ordine": "elenco"
-  },
-  {
-   "id": "marca",
-   "nome": "I re della Marca (selezione)",
-   "colore": "#b8862b",
-   "membri": [
-    "thengel",
-    "theoden",
-    "eomer"
    ],
    "ordine": "elenco"
   }

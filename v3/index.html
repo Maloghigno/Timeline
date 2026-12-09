@@ -208,7 +208,7 @@
     });
     arr('fili').forEach(function (f) {
       var mem = []; (Array.isArray(f && f.membri) ? f.membri : []).forEach(function (id) { if (perId(out.personaggi, id) && mem.indexOf(id) < 0) mem.push(id); });
-      out.fili.push({ id: nuovoId('f', f && f.id), nome: testo(f && f.nome, 60) || 'Filo', colore: colore(f && f.colore, PALETTE[1]), membri: mem, ordine: f && f.ordine === 'elenco' ? 'elenco' : 'nascita' });
+      out.fili.push({ id: nuovoId('f', f && f.id), nome: testo(f && f.nome, 60) || 'Filo', colore: colore(f && f.colore, PALETTE[1]), membri: mem, ordine: f && f.ordine === 'elenco' ? 'elenco' : 'nascita', spento: !!(f && f.spento) });
     });
     arr('eventi').forEach(function (e) {
       e = e || {};
@@ -217,7 +217,8 @@
     });
     return out;
   }
-  function carica(o) { D = o; ui.modifica = null; ui.catNascoste = {}; ui.filiOff = {}; salva(); tutto(); }
+  function filiIniziali() { ui.filiOff = {}; D.fili.forEach(function (f) { if (f.spento) ui.filiOff[f.id] = true; }); }   // spento: il filo parte nascosto
+  function carica(o) { D = o; ui.modifica = null; ui.catNascoste = {}; filiIniziali(); salva(); tutto(); }
   function esporta() {
     var nome = (D.titolo || 'timeline').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'timeline';
     var blob = new Blob([JSON.stringify(D, null, 2)], { type: 'application/json' });
@@ -690,6 +691,7 @@
     var salvato = localStorage.getItem(CHIAVE);
     if (salvato) D = pulisci(JSON.parse(salvato));
   } catch (e) { D = vuoti(); }
+  filiIniziali();
   window.addEventListener('resize', function () { ridisegna(true); });
   tutto();
   if (/[?&]demo=westeros\b/.test(location.search)) demo(true);
