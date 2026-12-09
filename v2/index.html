@@ -76,7 +76,7 @@
   <div id="calcolo">calcolo le righe…</div>
 </div>
 <footer>Ogni barra va dall'età adulta alla morte. Il colore indica la categoria; la striscia in basso, il secondo gruppo.
-  I gruppi sono le aree colorate; le bande verticali sono eventi; le linee tra le barre sono fili. Raggruppamenti a giudizio dell'autore, non verificati su fonti.</footer>
+  I gruppi sono le aree colorate; le bande verticali sono eventi, i pallini eventi di un giorno; le linee tra le barre sono fili. Raggruppamenti a giudizio dell'autore, non verificati su fonti.</footer>
 <div id="scheda"></div>
 
 <script src="../src/personaggi.js" charset="utf-8"></script>
@@ -205,24 +205,43 @@
     tela.innerHTML = ''; asse.innerHTML = '';
     els = { p: [], g: {} };
 
+    // righe delle etichette degli eventi (senza sovrapposizioni); l'asse cresce di conseguenza
+    var dataEv = function (d) { return V2Layout.anno(new Date(d[0], d[1] - 1, d[2])); };
+    var puntuale = function (e) { return e.da[0] === e.a[0] && e.da[1] === e.a[1] && e.da[2] === e.a[2]; };
+    var rigaEv = {}, fineRiga = [];
+    EVENTI.slice().sort(function (a, b) { return dataEv(a.da) - dataEv(b.da); }).forEach(function (e) {
+      var x0 = X(dataEv(e.da)), x1 = X(dataEv(e.a)), tw = e.nome.length * 5.6;
+      var fine = puntuale(e) ? x0 + 9 + tw : x0 + Math.max(tw + 10, x1 - x0);
+      var r = 0; while (fineRiga[r] != null && fineRiga[r] > x0 - 6) r++;
+      fineRiga[r] = fine; rigaEv[e.id] = r;
+    });
+    var HA = Math.max(66, 40 + fineRiga.length * 13 + 2);
+    asse.setAttribute('height', HA);
+
     // asse: tacche ogni 25 anni
     var gAsse = el('g', {}, asse);
     var gGriglia = el('g', { id: 'g-griglia' }, tela);
     for (var y = L.T0; y <= L.T1; y += 25) {
       var sec = (y % 100 === 0);
-      el('line', { x1: X(y), x2: X(y), y1: sec ? 14 : 22, y2: 66, stroke: '#cdbf9f', 'stroke-width': sec ? 1.2 : .7 }, gAsse);
+      el('line', { x1: X(y), x2: X(y), y1: sec ? 14 : 22, y2: HA, stroke: '#cdbf9f', 'stroke-width': sec ? 1.2 : .7 }, gAsse);
       var t = el('text', { x: X(y) + 4, y: sec ? 24 : 28, 'font-size': sec ? 13 : 10.5, 'font-weight': sec ? 700 : 400, fill: sec ? '#603913' : '#8a7355' }, gAsse);
       t.textContent = y;
       el('line', { x1: X(y), x2: X(y), y1: 0, y2: H, stroke: sec ? '#d9cdb3' : '#ece4d3', 'stroke-width': sec ? 1 : .6 }, gGriglia);
     }
-    // eventi: banda di sfondo + etichetta nell'asse
+    // eventi: banda di sfondo + etichetta nell'asse; un evento di un solo giorno e' un pallino e una linea sottile
     var gEv = el('g', { id: 'g-eventi' }, tela), aEv = el('g', { id: 'a-eventi' }, asse);
-    EVENTI.forEach(function (e, i) {
-      var x0 = X(V2Layout.anno(new Date(e.da[0], e.da[1] - 1, e.da[2]))), x1 = X(V2Layout.anno(new Date(e.a[0], e.a[1] - 1, e.a[2])));
+    EVENTI.forEach(function (e) {
+      var x0 = X(dataEv(e.da)), x1 = X(dataEv(e.a)), ly = 40 + rigaEv[e.id] * 13;
+      if (puntuale(e)) {
+        el('line', { x1: x0, x2: x0, y1: 0, y2: H, stroke: e.colore, 'stroke-opacity': .35, 'stroke-width': 1, 'stroke-dasharray': '3 3' }, gEv);
+        el('line', { x1: x0, x2: x0, y1: ly + 1, y2: HA, stroke: e.colore, 'stroke-opacity': .35, 'stroke-width': 1 }, aEv);
+        el('circle', { cx: x0, cy: ly - 4, r: 4.5, fill: e.colore, stroke: '#fff', 'stroke-width': 1.2 }, aEv);
+        var tp = el('text', { x: x0 + 8, y: ly, 'font-size': 9.5, 'font-weight': 700, fill: e.colore }, aEv); tp.textContent = e.nome;
+        return;
+      }
       el('rect', { x: x0, y: 0, width: x1 - x0, height: H, fill: e.colore, opacity: .10 }, gEv);
       el('line', { x1: x0, x2: x0, y1: 0, y2: H, stroke: e.colore, 'stroke-opacity': .3, 'stroke-width': 1 }, gEv);
       el('line', { x1: x1, x2: x1, y1: 0, y2: H, stroke: e.colore, 'stroke-opacity': .3, 'stroke-width': 1 }, gEv);
-      var ly = 40 + (i % 2) * 13;
       var tw = e.nome.length * 5.6 + 10;
       el('rect', { x: x0, y: ly - 10, width: Math.max(tw, x1 - x0), height: 12, rx: 3, fill: e.colore, opacity: .9 }, aEv);
       var tx = el('text', { x: x0 + 5, y: ly, 'font-size': 9.5, 'font-weight': 700, fill: '#fff' }, aEv); tx.textContent = e.nome;
